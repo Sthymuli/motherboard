@@ -26621,7 +26621,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "KLJ-01304T-08R07W"
+		(property "Value" "GSPK2004PN-8R1W-L100"
 			(at 528.828 79.756 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26632,7 +26632,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:Speaker KELIKING KLJ-01304T-08R07W"
+		(property "Footprint" "sthymuli_jlc:Speaker_Wire_Pads_SMD"
 			(at 535.94 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -26654,7 +26654,7 @@
 				)
 			)
 		)
-		(property "Description" "Speaker"
+		(property "Description" "Speaker 8R 1W, 100 mm wire leads, hand-soldered to pads"
 			(at 535.94 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -26665,7 +26665,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C18186315"
+		(property "LCSC" "C530544"
 			(at 535.94 80.01 0)
 			(hide yes)
 			(show_name no)
