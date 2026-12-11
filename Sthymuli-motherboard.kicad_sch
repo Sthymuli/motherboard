@@ -9323,12 +9323,6 @@
 		(uuid "fdd72b14-32f3-4266-93cb-558ebc2378f1")
 	)
 	(junction
-		(at 523.24 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "03898329-4d09-455e-9903-ac6d67170057")
-	)
-	(junction
 		(at 369.57 332.74)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9345,12 +9339,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "087f4e39-8b91-4d92-a5c1-3f3e70f9ed24")
-	)
-	(junction
-		(at 523.24 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "099ecece-6b49-42bf-aa78-2bbbeb88bb3c")
 	)
 	(junction
 		(at 370.84 105.41)
@@ -9387,12 +9375,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "198a57e5-f9cd-4573-a7dd-f18be046eeb1")
-	)
-	(junction
-		(at 529.59 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "19d85744-a14c-4a8c-b661-cfd10b1a9bb5")
 	)
 	(junction
 		(at 118.11 92.71)
@@ -9545,18 +9527,6 @@
 		(uuid "5d7c550a-7839-457a-b3aa-8f6cab3abedd")
 	)
 	(junction
-		(at 529.59 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5e81113b-e6fa-4ef4-85ae-c1ede35527f2")
-	)
-	(junction
-		(at 521.97 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5f45ef52-df73-4323-8014-dc055046a3b1")
-	)
-	(junction
 		(at 350.52 166.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9597,12 +9567,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "729c0b80-c175-4b17-862d-65c3d358f5ee")
-	)
-	(junction
-		(at 521.97 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7a2d95f8-a3ea-49b6-a7db-958c4b5a235e")
 	)
 	(junction
 		(at 223.52 354.33)
@@ -9657,18 +9621,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9758053e-e090-4443-8378-930cbe164d17")
-	)
-	(junction
-		(at 519.43 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9bf92bdd-d48f-4fda-8479-57c54bbb0863")
-	)
-	(junction
-		(at 485.14 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9c9be7bc-9fbf-48c8-abf5-b44e5903ff68")
 	)
 	(junction
 		(at 508 135.89)
@@ -10008,16 +9960,6 @@
 	)
 	(wire
 		(pts
-			(xy 529.59 59.69) (xy 529.59 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00660cd6-2944-4d0c-a001-7d55396b79d1")
-	)
-	(wire
-		(pts
 			(xy 139.7 307.34) (xy 139.7 323.85)
 		)
 		(stroke
@@ -10025,26 +9967,6 @@
 			(type default)
 		)
 		(uuid "00c1a128-5fb7-458f-a9b3-a15929e5b26b")
-	)
-	(wire
-		(pts
-			(xy 519.43 59.69) (xy 519.43 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01175dce-7149-4add-adc4-28e2022fd48d")
-	)
-	(wire
-		(pts
-			(xy 537.21 68.58) (xy 537.21 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "012b4b2d-291b-4889-a0da-4e94cdd40670")
 	)
 	(wire
 		(pts
@@ -10248,26 +10170,6 @@
 	)
 	(wire
 		(pts
-			(xy 482.6 72.39) (xy 485.14 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b7fb225-7cf0-4460-ae99-eeda065bab92")
-	)
-	(wire
-		(pts
-			(xy 537.21 69.85) (xy 529.59 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bfb7813-4177-43d4-9d8d-437acf3d2074")
-	)
-	(wire
-		(pts
 			(xy 297.18 68.58) (xy 297.18 83.82)
 		)
 		(stroke
@@ -10445,16 +10347,6 @@
 			(type default)
 		)
 		(uuid "110c7d91-e865-4947-b702-8a0370147837")
-	)
-	(wire
-		(pts
-			(xy 537.21 59.69) (xy 529.59 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "114af34a-994a-4d38-aa18-4cbd2f4e890b")
 	)
 	(wire
 		(pts
@@ -10708,16 +10600,6 @@
 	)
 	(wire
 		(pts
-			(xy 473.71 77.47) (xy 491.49 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1cb34429-28d9-4905-a5be-cdc153b593b4")
-	)
-	(wire
-		(pts
 			(xy 106.68 382.27) (xy 101.6 382.27)
 		)
 		(stroke
@@ -10825,16 +10707,6 @@
 			(type default)
 		)
 		(uuid "223eb000-ff54-4b62-9859-fc32cdfaee39")
-	)
-	(wire
-		(pts
-			(xy 473.71 74.93) (xy 491.49 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24efc207-ce11-4be9-8f82-59b779ca2d98")
 	)
 	(wire
 		(pts
@@ -10948,16 +10820,6 @@
 	)
 	(wire
 		(pts
-			(xy 525.78 77.47) (xy 530.86 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "285de1a4-b1ae-45a3-8cfd-6f1c4ec8bfc1")
-	)
-	(wire
-		(pts
 			(xy 215.9 354.33) (xy 223.52 354.33)
 		)
 		(stroke
@@ -10975,16 +10837,6 @@
 			(type default)
 		)
 		(uuid "29e9fb7c-ea4a-4163-8e73-e3e31eb8ca5f")
-	)
-	(wire
-		(pts
-			(xy 525.78 77.47) (xy 525.78 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29ff0b47-36e5-4826-a2f2-afcbad0ac3ad")
 	)
 	(wire
 		(pts
@@ -11248,16 +11100,6 @@
 	)
 	(wire
 		(pts
-			(xy 473.71 80.01) (xy 491.49 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3448f788-3226-4197-b396-54050e588f78")
-	)
-	(wire
-		(pts
 			(xy 420.37 237.49) (xy 441.96 237.49)
 		)
 		(stroke
@@ -11335,16 +11177,6 @@
 			(type default)
 		)
 		(uuid "3a08d4d4-4767-4f8e-aa43-75aca8ff6b99")
-	)
-	(wire
-		(pts
-			(xy 491.49 72.39) (xy 485.14 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a52b863-d61f-498b-82ef-b65721e27358")
 	)
 	(wire
 		(pts
@@ -11435,16 +11267,6 @@
 			(type default)
 		)
 		(uuid "3e300627-76ce-46ae-811b-b7547b8d1704")
-	)
-	(wire
-		(pts
-			(xy 485.14 72.39) (xy 485.14 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3eab3f73-d0f3-4998-bade-4d3f977ee940")
 	)
 	(wire
 		(pts
@@ -11828,16 +11650,6 @@
 	)
 	(wire
 		(pts
-			(xy 523.24 69.85) (xy 521.97 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "506bfa29-95cb-4609-85c1-e1b4483fd094")
-	)
-	(wire
-		(pts
 			(xy 115.57 186.69) (xy 114.3 186.69)
 		)
 		(stroke
@@ -11845,36 +11657,6 @@
 			(type default)
 		)
 		(uuid "5090669c-03f5-4122-8f94-8ea9e89900f7")
-	)
-	(wire
-		(pts
-			(xy 514.35 74.93) (xy 523.24 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "509ce199-f06e-4340-89e8-3186974b861b")
-	)
-	(wire
-		(pts
-			(xy 521.97 59.69) (xy 519.43 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50fb4baa-9781-45d4-84c9-364ad8b5d0e7")
-	)
-	(wire
-		(pts
-			(xy 521.97 60.96) (xy 521.97 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50ff5988-8299-45a1-96de-af9acff3e6b1")
 	)
 	(wire
 		(pts
@@ -12358,16 +12140,6 @@
 	)
 	(wire
 		(pts
-			(xy 529.59 68.58) (xy 529.59 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66cb402e-8c02-4e7e-b5f9-c403fbae0403")
-	)
-	(wire
-		(pts
 			(xy 369.57 213.36) (xy 369.57 214.63)
 		)
 		(stroke
@@ -12375,16 +12147,6 @@
 			(type default)
 		)
 		(uuid "66ee0635-f232-46e6-9965-d856e2f6e95b")
-	)
-	(wire
-		(pts
-			(xy 525.78 80.01) (xy 514.35 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66f93e8e-42dd-44b5-8819-24b3a7d8b154")
 	)
 	(wire
 		(pts
@@ -12848,16 +12610,6 @@
 	)
 	(wire
 		(pts
-			(xy 529.59 69.85) (xy 523.24 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d354f00-16bf-4df8-91c8-737f9dc19c8d")
-	)
-	(wire
-		(pts
 			(xy 146.05 184.15) (xy 146.05 186.69)
 		)
 		(stroke
@@ -13015,16 +12767,6 @@
 			(type default)
 		)
 		(uuid "84fbbe1b-8c70-48f5-8e44-726a9ee25a89")
-	)
-	(wire
-		(pts
-			(xy 519.43 58.42) (xy 519.43 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "859c0151-cc18-4114-9b41-5862e5973a53")
 	)
 	(wire
 		(pts
@@ -13248,26 +12990,6 @@
 	)
 	(wire
 		(pts
-			(xy 537.21 60.96) (xy 537.21 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91bbb291-737b-4820-ab46-fb03115f0a78")
-	)
-	(wire
-		(pts
-			(xy 514.35 72.39) (xy 525.78 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91cb232b-5551-45dc-a8dd-3a596acff379")
-	)
-	(wire
-		(pts
 			(xy 80.01 193.04) (xy 82.55 193.04)
 		)
 		(stroke
@@ -13335,26 +13057,6 @@
 			(type default)
 		)
 		(uuid "95030691-5d49-4edb-8bc8-6a2e40847faa")
-	)
-	(wire
-		(pts
-			(xy 514.35 77.47) (xy 519.43 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9513b0bf-a1a0-4896-9ef8-3dacf4bf2f0c")
-	)
-	(wire
-		(pts
-			(xy 485.14 90.17) (xy 485.14 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95966d31-6c66-40d0-95cf-01ac7488046f")
 	)
 	(wire
 		(pts
@@ -13558,16 +13260,6 @@
 	)
 	(wire
 		(pts
-			(xy 525.78 72.39) (xy 525.78 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1e7f148-054f-474b-8267-bbb2789724e4")
-	)
-	(wire
-		(pts
 			(xy 297.18 83.82) (xy 297.18 93.98)
 		)
 		(stroke
@@ -13665,16 +13357,6 @@
 			(type default)
 		)
 		(uuid "a5076bf5-1fc5-4822-baf1-0915ee5d8164")
-	)
-	(wire
-		(pts
-			(xy 525.78 74.93) (xy 530.86 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7017633-ff5d-4734-852b-873f44f8ccdd")
 	)
 	(wire
 		(pts
@@ -13818,16 +13500,6 @@
 	)
 	(wire
 		(pts
-			(xy 523.24 74.93) (xy 523.24 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aed5cd5d-b07a-4efd-88a5-5b8f189a44a2")
-	)
-	(wire
-		(pts
 			(xy 267.97 95.25) (xy 270.51 95.25)
 		)
 		(stroke
@@ -13895,16 +13567,6 @@
 			(type default)
 		)
 		(uuid "b395abdf-93fe-4e6a-9be3-d9fbb266431d")
-	)
-	(wire
-		(pts
-			(xy 514.35 69.85) (xy 521.97 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3a79f7f-dbe1-411a-a7f1-82fcaca4fa09")
 	)
 	(wire
 		(pts
@@ -14258,16 +13920,6 @@
 	)
 	(wire
 		(pts
-			(xy 473.71 72.39) (xy 474.98 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2d0ef23-37ac-43b5-8632-6ff1083a16cf")
-	)
-	(wire
-		(pts
 			(xy 370.84 240.03) (xy 372.11 240.03)
 		)
 		(stroke
@@ -14375,16 +14027,6 @@
 			(type default)
 		)
 		(uuid "ca106c00-cb79-4a88-85b8-956650db401b")
-	)
-	(wire
-		(pts
-			(xy 521.97 69.85) (xy 521.97 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca2c2b6a-e242-4587-b018-3ec7e49638a2")
 	)
 	(wire
 		(pts
@@ -14665,16 +14307,6 @@
 			(type default)
 		)
 		(uuid "d6577e1e-2f24-4ca7-8308-60c26e14dd33")
-	)
-	(wire
-		(pts
-			(xy 529.59 59.69) (xy 521.97 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d67415b7-b0c1-4e1b-b075-193f8835be1c")
 	)
 	(wire
 		(pts
@@ -15355,16 +14987,6 @@
 			(type default)
 		)
 		(uuid "f49c600f-5bb0-49e9-b70a-f48724b2b216")
-	)
-	(wire
-		(pts
-			(xy 523.24 74.93) (xy 523.24 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f554c02a-b39d-48da-a43e-a211e02a6454")
 	)
 	(wire
 		(pts
@@ -17024,30 +16646,6 @@
 			)
 		)
 	)
-	(global_label "SPK_EN"
-		(shape output)
-		(at 473.71 72.39 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "704abb4a-ca52-4a63-bd24-4f12a23a9b38")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 463.5282 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "B-"
 		(shape passive)
 		(at 146.05 121.92 180)
@@ -17349,30 +16947,6 @@
 		(uuid "84d1b3b7-44e8-4d92-a5e8-7bf92963b4a7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 223.52 365.76 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "I2S1_WS"
-		(shape output)
-		(at 473.71 74.93 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8536fa97-d2cb-4033-97bc-9abc28702b49")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 462.863 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17813,30 +17387,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "I2S1_DOUT"
-		(shape output)
-		(at 473.71 80.01 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ae066f8b-d97f-4cbd-8021-db2fd20ec3a4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 460.6253 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -18933,30 +18483,6 @@
 		(uuid "f205ea81-f12d-4eda-b3e9-51b49faf7be6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 89.5432 294.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "I2S1_BCLK"
-		(shape output)
-		(at 473.71 77.47 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f452caf1-edd2-4324-a53c-6c58dc989617")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 460.6858 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26173,83 +25699,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 523.24 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "35ab36c4-a50b-46ea-9dd6-235282531461")
-		(property "Reference" "#PWR0151"
-			(at 523.24 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 525.526 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 523.24 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 523.24 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 523.24 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "aec832e6-af72-474e-8d06-0f0b8553ec05")
-		)
-		(instances
-			(project "Sthymuli-motherboard"
-				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
-					(reference "#PWR0151")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "sthymuli_jlc:SW_Push")
 		(at 146.05 201.93 90)
 		(unit 1)
@@ -26792,98 +26241,6 @@
 			(project "Sthymuli-motherboard"
 				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
 					(reference "C135")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sthymuli_jlc:Speaker")
-		(at 535.94 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3c548259-4d4b-48b0-84db-5997ed0695d8")
-		(property "Reference" "LS101"
-			(at 532.892 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GSPK2004PN-8R1W-L100"
-			(at 528.828 79.756 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "sthymuli_jlc:Speaker_Wire_Pads_SMD"
-			(at 535.94 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 535.686 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Speaker 8R 1W, 100 mm wire leads, hand-soldered to pads"
-			(at 535.94 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C530544"
-			(at 535.94 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "45f3421a-2357-4ab5-bb01-7f4666594881")
-		)
-		(pin "1"
-			(uuid "b9edd437-3089-4810-b741-4167fbd32671")
-		)
-		(instances
-			(project "Sthymuli-motherboard"
-				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
-					(reference "LS101")
 					(unit 1)
 				)
 			)
@@ -27666,140 +27023,6 @@
 			(project "Sthymuli-motherboard"
 				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
 					(reference "R108")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sthymuli_jlc:NS4168_C910588")
-		(at 502.92 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "45c7d7bc-6364-4973-9911-3b082a183447")
-		(property "Reference" "U106"
-			(at 502.92 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NS4168_C910588"
-			(at 502.92 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "sthymuli_jlc:ESOP-8_L4.9-W3.9-P1.27-LS6.0-BL-EP"
-			(at 502.92 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C910588.pdf"
-			(at 502.92 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 502.92 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Nsiway(纳芯威)"
-			(at 502.92 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "NS4168"
-			(at 502.92 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C910588"
-			(at 502.92 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "28fd9248-7b7d-488f-a119-8444833770ed")
-		)
-		(pin "2"
-			(uuid "cb82db32-be2d-4ae9-b04c-63a1154a249e")
-		)
-		(pin "8"
-			(uuid "dd12709a-2d92-4127-b01e-5acb50f4a853")
-		)
-		(pin "7"
-			(uuid "6c1946dc-83eb-4224-99e0-4e108d9b1da1")
-		)
-		(pin "3"
-			(uuid "3ac9a755-fb83-41de-8b42-ff175c7624f3")
-		)
-		(pin "4"
-			(uuid "dc616b42-cad5-4135-8dfc-b70d1af095a3")
-		)
-		(pin "6"
-			(uuid "9824b099-a965-4a49-a274-0063e1f51843")
-		)
-		(pin "9"
-			(uuid "d3c886f7-ae91-4552-a33a-2c4771cfdaf5")
-		)
-		(pin "1"
-			(uuid "62e9b031-99fb-46d8-9548-0065c81d740a")
-		)
-		(instances
-			(project "Sthymuli-motherboard"
-				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
-					(reference "U106")
 					(unit 1)
 				)
 			)
@@ -30305,273 +29528,6 @@
 		)
 	)
 	(symbol
-		(lib_id "sthymuli_jlc:R")
-		(at 478.79 72.39 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5a27f215-a705-4c74-9430-75f9e1e6bfa2")
-		(property "Reference" "R129"
-			(at 478.79 68.58 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 478.79 72.39 90)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
-			(at 478.79 74.168 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C11702.html"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C11702"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" ""
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" "0.0011USD"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Process" "SMT"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Minimum Qty" "20"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Attrition Qty" "10"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Class" "Basic Component"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "0402WGF1001TCE"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Resistance" "1kΩ"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power(Watts)" "62.5mW"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Type" "Thick Film Resistors"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Overload Voltage (Max)" "75V"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±1%"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 478.79 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "70566e9c-42f8-4931-9e67-f1353138a21b")
-		)
-		(pin "1"
-			(uuid "c886cc71-9019-4c65-b45b-9cbff34bdd76")
-		)
-		(instances
-			(project "Sthymuli-motherboard"
-				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
-					(reference "R129")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 420.37 240.03 0)
 		(mirror y)
@@ -30645,242 +29601,6 @@
 			(project "Sthymuli-motherboard"
 				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
 					(reference "#PWR0141")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sthymuli_jlc:C")
-		(at 521.97 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5e09ca83-bc52-4f0d-8794-07f2fe132159")
-		(property "Reference" "C124"
-			(at 524.51 62.2299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1uF 25V"
-			(at 524.51 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
-			(at 520.192 64.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
-			(at 521.97 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 521.97 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C52923"
-			(at 521.97 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" ""
-			(at 521.97 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" "0.0143USD"
-			(at 521.97 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Process" "SMT"
-			(at 521.97 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Minimum Qty" "20"
-			(at 521.97 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Attrition Qty" "10"
-			(at 521.97 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Class" "Basic Component"
-			(at 521.97 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 521.97 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 521.97 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "CL05A105KA5NQNC"
-			(at 521.97 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage Rated" "25V"
-			(at 524.51 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(justify left)
-			)
-		)
-		(property "Tolerance" "±10%"
-			(at 521.97 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Capacitance" "1uF"
-			(at 521.97 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temperature Coefficient" "X5R"
-			(at 521.97 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "92768be5-f6e0-4351-b497-e0849a83f155")
-		)
-		(pin "2"
-			(uuid "33a88878-bf22-4446-8ef7-b7762f885d11")
-		)
-		(instances
-			(project "Sthymuli-motherboard"
-				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
-					(reference "C124")
 					(unit 1)
 				)
 			)
@@ -32202,242 +30922,6 @@
 			(project "Sthymuli-motherboard"
 				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
 					(reference "R119")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sthymuli_jlc:C")
-		(at 529.59 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "748821ec-72cf-4a7a-bec9-9507296c9416")
-		(property "Reference" "C126"
-			(at 532.13 62.2299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47uF 10V"
-			(at 532.13 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "sthymuli_jlc:C_1206_3216Metric"
-			(at 527.812 64.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A476MPHNNNE_C96123.pdf"
-			(at 529.59 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10V 47uF X5R ±20% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 529.59 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C96123"
-			(at 529.59 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "413890"
-			(at 529.59 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" "0.069USD"
-			(at 529.59 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Process" "SMT"
-			(at 529.59 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Minimum Qty" "5"
-			(at 529.59 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Attrition Qty" "4"
-			(at 529.59 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Class" "Basic Component"
-			(at 529.59 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 529.59 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 529.59 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "CL31A476MPHNNNE"
-			(at 529.59 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage Rated" "10V"
-			(at 532.13 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(justify left)
-			)
-		)
-		(property "Tolerance" "±20%"
-			(at 529.59 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Capacitance" "47uF"
-			(at 529.59 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temperature Coefficient" "X5R"
-			(at 529.59 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "50a1c661-67f8-4f9c-b8cd-6e90c525fb49")
-		)
-		(pin "2"
-			(uuid "8d252dbe-da18-4c39-a232-71bf3bb882dc")
-		)
-		(instances
-			(project "Sthymuli-motherboard"
-				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
-					(reference "C126")
 					(unit 1)
 				)
 			)
@@ -34691,83 +33175,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 485.14 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "81f03c88-91e2-4aca-a8ff-68f0e5e6eaa7")
-		(property "Reference" "#PWR0144"
-			(at 485.14 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 487.426 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 485.14 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 485.14 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 485.14 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "27d29185-9d8e-4d93-ac06-bfc8f8cd9fc2")
-		)
-		(instances
-			(project "Sthymuli-motherboard"
-				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
-					(reference "#PWR0144")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 350.52 144.78 0)
 		(unit 1)
@@ -35434,242 +33841,6 @@
 			(project "Sthymuli-motherboard"
 				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
 					(reference "JP108")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sthymuli_jlc:C")
-		(at 537.21 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "946d8fd1-1a3b-4fb1-b6fa-8c9eb24061e6")
-		(property "Reference" "C127"
-			(at 539.75 62.2299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47uF 10V"
-			(at 539.75 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "sthymuli_jlc:C_1206_3216Metric"
-			(at 535.432 64.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A476MPHNNNE_C96123.pdf"
-			(at 537.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10V 47uF X5R ±20% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
-			(at 537.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C96123"
-			(at 537.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "413890"
-			(at 537.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" "0.069USD"
-			(at 537.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Process" "SMT"
-			(at 537.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Minimum Qty" "5"
-			(at 537.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Attrition Qty" "4"
-			(at 537.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Class" "Basic Component"
-			(at 537.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Category" "Capacitors,Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 537.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 537.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "CL31A476MPHNNNE"
-			(at 537.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage Rated" "10V"
-			(at 539.75 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(justify left)
-			)
-		)
-		(property "Tolerance" "±20%"
-			(at 537.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Capacitance" "47uF"
-			(at 537.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temperature Coefficient" "X5R"
-			(at 537.21 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f2389d14-568f-4331-a887-505836e74e75")
-		)
-		(pin "2"
-			(uuid "a82df961-9749-4555-a53d-aff1ab5fcfe2")
-		)
-		(instances
-			(project "Sthymuli-motherboard"
-				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
-					(reference "C127")
 					(unit 1)
 				)
 			)
@@ -41256,84 +39427,6 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 519.43 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c686a218-8187-4e70-93d4-142ed777a5ef")
-		(property "Reference" "#PWR0150"
-			(at 519.43 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 519.43 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 519.43 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 519.43 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 519.43 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5c59fa23-c19f-41ee-a3b1-ec4354604463")
-		)
-		(instances
-			(project "Sthymuli-motherboard"
-				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
-					(reference "#PWR0150")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
 		(at 137.16 354.33 0)
 		(unit 1)
 		(body_style 1)
@@ -42203,274 +40296,6 @@
 			(project "Sthymuli-motherboard"
 				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
 					(reference "#PWR0158")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sthymuli_jlc:R")
-		(at 485.14 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d8a3dd03-6613-4ed4-97e4-1c2827c0b51d")
-		(property "Reference" "R130"
-			(at 487.68 86.3599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 485.14 86.36 90)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-			)
-		)
-		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
-			(at 483.362 86.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25741.html"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25741"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" ""
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" "0.004USD"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Process" "SMT"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Minimum Qty" "20"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Attrition Qty" "10"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Class" "Basic Component"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "0402WGF1003TCE"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Resistance" "100kΩ"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power(Watts)" "62.5mW"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Type" "Thick Film Resistors"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Overload Voltage (Max)" "75V"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±1%"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 485.14 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "30ee0739-04f5-4a6a-9d05-ff7127473e56")
-		)
-		(pin "2"
-			(uuid "d15a73fb-5521-42a7-8d4a-562a02890457")
-		)
-		(instances
-			(project "Sthymuli-motherboard"
-				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
-					(reference "R130")
 					(unit 1)
 				)
 			)
