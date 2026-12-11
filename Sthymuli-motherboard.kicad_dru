@@ -2,3 +2,6 @@
 (rule usb_grid
   (condition "A.NetClass == 'USB'")
   (constraint clearance (min 0.127mm)))
+(rule cc_vs_j101_pads
+  (condition "(A.NetName == 'Net-(J101-CC1)' || A.NetName == 'Net-(J101-CC2)') && B.memberOfFootprint('J101')")
+  (constraint clearance (min 0.15mm)))
