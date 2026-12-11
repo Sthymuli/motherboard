@@ -1667,7 +1667,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 104.14 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -1678,7 +1678,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25741.html"
 			(at 104.14 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -1689,7 +1689,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 104.14 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -1700,7 +1700,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C25803"
+		(property "Part" "0402WGF1003TCE"
+			(at 104.14 69.85 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 104.14 69.85 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 104.14 69.85 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 104.14 69.85 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.004USD"
+			(at 104.14 69.85 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 104.14 69.85 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
 			(at 104.14 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -2179,7 +2233,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 95.25 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -2190,7 +2244,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C11702.html"
 			(at 95.25 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -2201,7 +2255,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 95.25 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -2212,7 +2266,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "Part" "0402WGF1001TCE"
+			(at 95.25 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 95.25 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 95.25 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 95.25 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0011USD"
+			(at 95.25 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 95.25 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 95.25 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -2716,7 +2824,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 161.29 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2727,7 +2835,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25741.html"
 			(at 161.29 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2738,7 +2846,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 161.29 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2749,7 +2857,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C25803"
+		(property "Part" "0402WGF1003TCE"
+			(at 161.29 82.55 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 161.29 82.55 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 161.29 82.55 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 161.29 82.55 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.004USD"
+			(at 161.29 82.55 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 161.29 82.55 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
 			(at 161.29 82.55 0)
 			(hide yes)
 			(show_name no)

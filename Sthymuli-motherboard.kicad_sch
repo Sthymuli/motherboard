@@ -19277,7 +19277,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 367.792 66.802 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19287,7 +19287,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 364.49 67.818 90)
 			(hide yes)
 			(show_name no)
@@ -19298,7 +19298,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 364.49 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -19309,7 +19309,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 364.49 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -19320,7 +19320,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 364.49 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -19331,7 +19331,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 364.49 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -19342,7 +19342,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 364.49 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -19419,7 +19419,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 364.49 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -19430,7 +19430,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 366.522 65.278 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19723,7 +19723,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 373.38 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -19734,7 +19734,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25117.html"
 			(at 373.38 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -19745,7 +19745,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 470Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 373.38 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -19756,7 +19756,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C23179"
+		(property "Part" "0402WGF4700TCE"
+			(at 373.38 337.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 373.38 337.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 373.38 337.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 373.38 337.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.001USD"
+			(at 373.38 337.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 373.38 337.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25117"
 			(at 373.38 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -19837,7 +19891,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 78.74 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19848,7 +19902,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 80.772 201.93 90)
 			(hide yes)
 			(show_name no)
@@ -19859,7 +19913,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 82.55 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -19870,7 +19924,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 82.55 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -19881,7 +19935,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 82.55 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -19892,7 +19946,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 82.55 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -19903,7 +19957,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 82.55 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -19980,7 +20034,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 82.55 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -19991,7 +20045,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 79.248 204.216 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20082,7 +20136,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 432.562 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -20093,7 +20147,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1001t5e_C21190.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C11702.html"
 			(at 434.34 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -20104,7 +20158,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 434.34 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -20115,7 +20169,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C11702"
 			(at 434.34 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -20126,7 +20180,7 @@
 				)
 			)
 		)
-		(property "Stock" "39600858"
+		(property "Stock" ""
 			(at 434.34 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -20137,7 +20191,7 @@
 				)
 			)
 		)
-		(property "Price" "0.005USD"
+		(property "Price" "0.0011USD"
 			(at 434.34 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -20214,7 +20268,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1001T5E"
+		(property "Part" "0402WGF1001TCE"
 			(at 434.34 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -20236,7 +20290,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 434.34 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -20426,7 +20480,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 191.262 359.41 90)
 			(hide yes)
 			(show_name no)
@@ -20437,7 +20491,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4701t5e_C23162.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25900.html"
 			(at 193.04 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -20448,7 +20502,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 193.04 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -20459,7 +20513,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C25900"
 			(at 193.04 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -20470,7 +20524,7 @@
 				)
 			)
 		)
-		(property "Stock" "18931182"
+		(property "Stock" ""
 			(at 193.04 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -20481,7 +20535,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0011USD"
 			(at 193.04 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -20558,7 +20612,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF4701T5E"
+		(property "Part" "0402WGF4701TCE"
 			(at 193.04 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -20580,7 +20634,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 193.04 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -20695,7 +20749,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 496.062 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -20706,7 +20760,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C14663.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C307331.html"
 			(at 497.84 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -20717,7 +20771,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "100nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 497.84 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -20728,7 +20782,25 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "Stock" "22585876"
+			(at 497.84 133.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0076USD"
+			(at 497.84 133.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
 			(at 497.84 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -20794,7 +20866,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 497.84 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -20805,7 +20877,7 @@
 				)
 			)
 		)
-		(property "Part" "CC0603KRX7R9BB104"
+		(property "Part" "CL05B104KB54PNC"
 			(at 497.84 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -21295,7 +21367,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 86.0552 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -21306,7 +21378,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C307331.html"
 			(at 85.09 254 0)
 			(hide yes)
 			(show_name no)
@@ -21317,7 +21389,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 85.09 254 0)
 			(hide yes)
 			(show_name no)
@@ -21328,7 +21400,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "Part" "CL05B104KB54PNC"
+			(at 85.09 254 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 85.09 254 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 85.09 254 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "22585876"
+			(at 85.09 254 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0076USD"
+			(at 85.09 254 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rated" "50V"
+			(at 85.09 254 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
 			(at 86.0552 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -21684,7 +21810,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 367.792 76.962 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21694,7 +21820,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 364.49 77.978 90)
 			(hide yes)
 			(show_name no)
@@ -21705,7 +21831,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 364.49 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -21716,7 +21842,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 364.49 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -21727,7 +21853,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 364.49 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -21738,7 +21864,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 364.49 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -21749,7 +21875,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 364.49 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -21826,7 +21952,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 364.49 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -21837,7 +21963,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 366.522 75.438 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22007,7 +22133,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 420.37 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -22018,7 +22144,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C11702.html"
 			(at 420.37 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -22029,7 +22155,7 @@
 				)
 			)
 		)
-		(property "Description" "Balanced mic bias: MK_NORTH_N (capsule -) return to GND, matches the 1k feed resistor"
+		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 420.37 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -22040,7 +22166,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "Part" "0402WGF1001TCE"
+			(at 420.37 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 420.37 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 420.37 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 420.37 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0011USD"
+			(at 420.37 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 420.37 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 420.37 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -22099,7 +22279,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 405.13 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -22110,7 +22290,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C11702.html"
 			(at 405.13 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -22121,7 +22301,7 @@
 				)
 			)
 		)
-		(property "Description" "Balanced mic bias: MK_SOUTH_N (capsule -) return to GND, matches the 1k feed resistor"
+		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 405.13 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -22132,7 +22312,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "Part" "0402WGF1001TCE"
+			(at 405.13 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 405.13 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 405.13 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 405.13 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0011USD"
+			(at 405.13 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 405.13 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 405.13 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -22256,7 +22490,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 367.792 71.882 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22266,7 +22500,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 364.49 72.898 90)
 			(hide yes)
 			(show_name no)
@@ -22277,7 +22511,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 364.49 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -22288,7 +22522,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 364.49 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -22299,7 +22533,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 364.49 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -22310,7 +22544,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 364.49 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -22321,7 +22555,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 364.49 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -22398,7 +22632,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 364.49 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -22409,7 +22643,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 366.522 70.358 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22488,7 +22722,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 309.372 104.902 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22498,7 +22732,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 306.07 105.918 90)
 			(hide yes)
 			(show_name no)
@@ -22509,7 +22743,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 306.07 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -22520,7 +22754,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 306.07 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -22531,7 +22765,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 306.07 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -22542,7 +22776,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 306.07 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -22553,7 +22787,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 306.07 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -22630,7 +22864,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 306.07 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -22641,7 +22875,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 308.102 103.378 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22797,7 +23031,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 367.792 69.342 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22807,7 +23041,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 364.49 70.358 90)
 			(hide yes)
 			(show_name no)
@@ -22818,7 +23052,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 364.49 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -22829,7 +23063,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 364.49 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -22840,7 +23074,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 364.49 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -22851,7 +23085,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 364.49 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -22862,7 +23096,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 364.49 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -22939,7 +23173,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 364.49 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -22950,7 +23184,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 366.522 67.818 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23295,7 +23529,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 304.8 95.758 90)
 			(hide yes)
 			(show_name no)
@@ -23306,7 +23540,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1003t5e_C25803.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25741.html"
 			(at 304.8 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -23317,7 +23551,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 304.8 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -23328,7 +23562,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25803"
+		(property "LCSC" "C25741"
 			(at 304.8 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -23339,7 +23573,7 @@
 				)
 			)
 		)
-		(property "Stock" "12763435"
+		(property "Stock" ""
 			(at 304.8 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -23427,7 +23661,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1003T5E"
+		(property "Part" "0402WGF1003TCE"
 			(at 304.8 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -23449,7 +23683,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 304.8 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -23885,7 +24119,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 409.702 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -23896,7 +24130,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1001t5e_C21190.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C11702.html"
 			(at 411.48 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -23907,7 +24141,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 411.48 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -23918,7 +24152,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C11702"
 			(at 411.48 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -23929,7 +24163,7 @@
 				)
 			)
 		)
-		(property "Stock" "39600858"
+		(property "Stock" ""
 			(at 411.48 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -23940,7 +24174,7 @@
 				)
 			)
 		)
-		(property "Price" "0.005USD"
+		(property "Price" "0.0011USD"
 			(at 411.48 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -24017,7 +24251,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1001T5E"
+		(property "Part" "0402WGF1001TCE"
 			(at 411.48 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -24039,7 +24273,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 411.48 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -24308,7 +24542,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 424.942 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -24319,7 +24553,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1001t5e_C21190.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C11702.html"
 			(at 426.72 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -24330,7 +24564,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 426.72 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -24341,7 +24575,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C11702"
 			(at 426.72 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -24352,7 +24586,7 @@
 				)
 			)
 		)
-		(property "Stock" "39600858"
+		(property "Stock" ""
 			(at 426.72 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -24363,7 +24597,7 @@
 				)
 			)
 		)
-		(property "Price" "0.005USD"
+		(property "Price" "0.0011USD"
 			(at 426.72 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -24440,7 +24674,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1001T5E"
+		(property "Part" "0402WGF1001TCE"
 			(at 426.72 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -24462,7 +24696,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 426.72 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -24576,7 +24810,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 150.622 360.68 90)
 			(hide yes)
 			(show_name no)
@@ -24587,7 +24821,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C14663.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C307331.html"
 			(at 152.4 360.68 0)
 			(hide yes)
 			(show_name no)
@@ -24598,7 +24832,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "100nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 152.4 360.68 0)
 			(hide yes)
 			(show_name no)
@@ -24609,7 +24843,25 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "Stock" "22585876"
+			(at 152.4 360.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0076USD"
+			(at 152.4 360.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
 			(at 152.4 360.68 0)
 			(hide yes)
 			(show_name no)
@@ -24675,7 +24927,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 152.4 360.68 0)
 			(hide yes)
 			(show_name no)
@@ -24686,7 +24938,7 @@
 				)
 			)
 		)
-		(property "Part" "CC0603KRX7R9BB104"
+		(property "Part" "CL05B104KB54PNC"
 			(at 152.4 360.68 0)
 			(hide yes)
 			(show_name no)
@@ -25299,7 +25551,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 367.792 97.282 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25309,7 +25561,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 364.49 98.298 90)
 			(hide yes)
 			(show_name no)
@@ -25320,7 +25572,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 364.49 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -25331,7 +25583,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 364.49 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -25342,7 +25594,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 364.49 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -25353,7 +25605,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 364.49 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -25364,7 +25616,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 364.49 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -25441,7 +25693,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 364.49 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -25452,7 +25704,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 366.522 95.758 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26111,7 +26363,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 367.792 103.378 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26121,7 +26373,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 364.49 105.918 90)
 			(hide yes)
 			(show_name no)
@@ -26132,7 +26384,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 364.49 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -26143,7 +26395,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 364.49 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -26154,7 +26406,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 364.49 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -26165,7 +26417,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 364.49 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -26176,7 +26428,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 364.49 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -26253,7 +26505,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 364.49 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -26264,7 +26516,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 366.522 105.156 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26432,7 +26684,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 339.09 382.27 0)
 			(hide yes)
 			(show_name no)
@@ -26443,7 +26695,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C307331.html"
 			(at 339.09 382.27 0)
 			(hide yes)
 			(show_name no)
@@ -26454,7 +26706,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor (SRV05-4 VDD decoupling, place at the ESD array)"
+		(property "Description" "100nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 339.09 382.27 0)
 			(hide yes)
 			(show_name no)
@@ -26465,7 +26717,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "Part" "CL05B104KB54PNC"
+			(at 339.09 382.27 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 339.09 382.27 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 339.09 382.27 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "22585876"
+			(at 339.09 382.27 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0076USD"
+			(at 339.09 382.27 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rated" "50V"
+			(at 339.09 382.27 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
 			(at 339.09 382.27 0)
 			(hide yes)
 			(show_name no)
@@ -26604,7 +26910,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 368.3 83.058 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26614,7 +26920,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 364.49 85.598 90)
 			(hide yes)
 			(show_name no)
@@ -26625,7 +26931,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 364.49 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -26636,7 +26942,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 364.49 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -26647,7 +26953,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 364.49 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -26658,7 +26964,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 364.49 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -26669,7 +26975,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 364.49 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -26746,7 +27052,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 364.49 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -26757,7 +27063,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 366.522 84.582 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27010,7 +27316,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 410.464 56.642 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27020,7 +27326,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 409.448 58.42 90)
 			(hide yes)
 			(show_name no)
@@ -27031,7 +27337,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 407.67 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -27042,7 +27348,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 407.67 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -27053,7 +27359,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 407.67 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -27064,7 +27370,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 407.67 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -27075,7 +27381,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 407.67 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -27152,7 +27458,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 407.67 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -27163,7 +27469,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 409.194 55.372 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27252,7 +27558,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 149.098 316.23 90)
 			(hide yes)
 			(show_name no)
@@ -27263,7 +27569,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25879.html"
 			(at 147.32 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -27274,7 +27580,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 2.2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 147.32 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -27285,7 +27591,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C4190"
+		(property "Part" "0402WGF2201TCE"
+			(at 147.32 316.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 147.32 316.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 147.32 316.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 147.32 316.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.001USD"
+			(at 147.32 316.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 147.32 316.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25879"
 			(at 149.098 316.23 90)
 			(hide yes)
 			(show_name no)
@@ -28032,7 +28392,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 221.742 359.41 90)
 			(hide yes)
 			(show_name no)
@@ -28043,7 +28403,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4701t5e_C23162.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25900.html"
 			(at 223.52 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -28054,7 +28414,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 223.52 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -28065,7 +28425,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C25900"
 			(at 223.52 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -28076,7 +28436,7 @@
 				)
 			)
 		)
-		(property "Stock" "18931182"
+		(property "Stock" ""
 			(at 223.52 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -28087,7 +28447,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0011USD"
 			(at 223.52 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -28164,7 +28524,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF4701T5E"
+		(property "Part" "0402WGF4701TCE"
 			(at 223.52 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -28186,7 +28546,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 223.52 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -28804,7 +29164,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 368.046 79.502 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28814,7 +29174,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 364.49 80.518 90)
 			(hide yes)
 			(show_name no)
@@ -28825,7 +29185,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 364.49 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -28836,7 +29196,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 364.49 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -28847,7 +29207,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 364.49 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -28858,7 +29218,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 364.49 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -28869,7 +29229,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 364.49 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -28946,7 +29306,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 364.49 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -28957,7 +29317,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 366.522 77.978 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29437,7 +29797,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 151.638 316.23 90)
 			(hide yes)
 			(show_name no)
@@ -29448,7 +29808,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25879.html"
 			(at 149.86 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -29459,7 +29819,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 2.2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 149.86 316.23 0)
 			(hide yes)
 			(show_name no)
@@ -29470,7 +29830,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C4190"
+		(property "Part" "0402WGF2201TCE"
+			(at 149.86 316.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 149.86 316.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 149.86 316.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 149.86 316.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.001USD"
+			(at 149.86 316.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 149.86 316.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25879"
 			(at 151.638 316.23 90)
 			(hide yes)
 			(show_name no)
@@ -29777,7 +30191,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 280.67 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -29788,7 +30202,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
 			(at 280.67 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -29799,7 +30213,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 280.67 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -29810,7 +30224,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C22775"
+		(property "Part" "0402WGF1000TCE"
+			(at 280.67 350.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 280.67 350.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 280.67 350.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 280.67 350.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0012USD"
+			(at 280.67 350.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 280.67 350.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25076"
 			(at 280.67 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -29868,7 +30336,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 478.79 74.168 90)
 			(hide yes)
 			(show_name no)
@@ -29879,7 +30347,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1001t5e_C21190.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C11702.html"
 			(at 478.79 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -29890,7 +30358,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 478.79 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -29901,7 +30369,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C11702"
 			(at 478.79 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -29912,7 +30380,7 @@
 				)
 			)
 		)
-		(property "Stock" "39600858"
+		(property "Stock" ""
 			(at 478.79 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -29923,7 +30391,7 @@
 				)
 			)
 		)
-		(property "Price" "0.005USD"
+		(property "Price" "0.0011USD"
 			(at 478.79 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -30000,7 +30468,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1001T5E"
+		(property "Part" "0402WGF1001TCE"
 			(at 478.79 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -30022,7 +30490,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 478.79 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -30205,7 +30673,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 524.51 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30216,7 +30684,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 520.192 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -30227,7 +30695,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 521.97 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -30238,7 +30706,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 521.97 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -30249,7 +30717,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 521.97 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -30260,7 +30728,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 521.97 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -30271,7 +30739,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 521.97 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -30348,7 +30816,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 521.97 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -30359,7 +30827,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 524.51 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30688,7 +31156,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 160.9852 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -30699,7 +31167,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C307331.html"
 			(at 160.02 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -30710,7 +31178,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "100nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 160.02 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -30721,7 +31189,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "Part" "CL05B104KB54PNC"
+			(at 160.02 201.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 160.02 201.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 160.02 201.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "22585876"
+			(at 160.02 201.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0076USD"
+			(at 160.02 201.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rated" "50V"
+			(at 160.02 201.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
 			(at 160.9852 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -30780,7 +31302,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 82.042 358.14 90)
 			(hide yes)
 			(show_name no)
@@ -30791,7 +31313,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1002t5e_C25804.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25744.html"
 			(at 83.82 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -30802,7 +31324,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 83.82 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -30813,7 +31335,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25744"
 			(at 83.82 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -30824,7 +31346,7 @@
 				)
 			)
 		)
-		(property "Stock" "42116871"
+		(property "Stock" ""
 			(at 83.82 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -30835,7 +31357,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0029USD"
 			(at 83.82 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -30912,7 +31434,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1002T5E"
+		(property "Part" "0402WGF1002TCE"
 			(at 83.82 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -30934,7 +31456,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 83.82 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -31450,7 +31972,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 229.362 359.41 90)
 			(hide yes)
 			(show_name no)
@@ -31461,7 +31983,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4701t5e_C23162.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25900.html"
 			(at 231.14 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -31472,7 +31994,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 231.14 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -31483,7 +32005,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C25900"
 			(at 231.14 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -31494,7 +32016,7 @@
 				)
 			)
 		)
-		(property "Stock" "18931182"
+		(property "Stock" ""
 			(at 231.14 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -31505,7 +32027,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0011USD"
 			(at 231.14 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -31582,7 +32104,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF4701T5E"
+		(property "Part" "0402WGF4701TCE"
 			(at 231.14 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -31604,7 +32126,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 231.14 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -32019,7 +32541,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 397.51 94.742 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32029,7 +32551,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 399.288 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -32040,7 +32562,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 397.51 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -32051,7 +32573,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 397.51 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -32062,7 +32584,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 397.51 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -32073,7 +32595,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 397.51 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -32084,7 +32606,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 397.51 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -32161,7 +32683,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 397.51 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -32172,7 +32694,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 399.034 96.012 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32417,7 +32939,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 97.282 204.47 90)
 			(hide yes)
 			(show_name no)
@@ -32428,7 +32950,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1003t5e_C25803.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25741.html"
 			(at 99.06 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -32439,7 +32961,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 99.06 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -32450,7 +32972,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25803"
+		(property "LCSC" "C25741"
 			(at 99.06 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -32461,7 +32983,7 @@
 				)
 			)
 		)
-		(property "Stock" "12763435"
+		(property "Stock" ""
 			(at 99.06 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -32549,7 +33071,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1003T5E"
+		(property "Part" "0402WGF1003TCE"
 			(at 99.06 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -32571,7 +33093,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 99.06 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -32673,7 +33195,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 267.208 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32683,7 +33205,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 269.748 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -32694,7 +33216,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 267.97 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -32705,7 +33227,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 267.97 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -32716,7 +33238,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 267.97 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -32727,7 +33249,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 267.97 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -32738,7 +33260,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 267.97 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -32815,7 +33337,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 267.97 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -32826,7 +33348,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 268.732 86.868 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32917,7 +33439,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 348.742 149.86 90)
 			(hide yes)
 			(show_name no)
@@ -32928,7 +33450,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1000t5e_C22775.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
 			(at 350.52 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -32939,7 +33461,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 100Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 350.52 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -32950,7 +33472,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22775"
+		(property "LCSC" "C25076"
 			(at 350.52 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -32961,7 +33483,7 @@
 				)
 			)
 		)
-		(property "Stock" "12707300"
+		(property "Stock" ""
 			(at 350.52 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -32972,7 +33494,7 @@
 				)
 			)
 		)
-		(property "Price" "0.005USD"
+		(property "Price" "0.0012USD"
 			(at 350.52 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -33049,7 +33571,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1000T5E"
+		(property "Part" "0402WGF1000TCE"
 			(at 350.52 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -33071,7 +33593,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 350.52 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -33289,7 +33811,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 304.8 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -33300,7 +33822,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C307331.html"
 			(at 304.8 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -33311,7 +33833,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor (SRV05-4 VDD decoupling, place at the ESD array)"
+		(property "Description" "100nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 304.8 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -33322,7 +33844,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "Part" "CL05B104KB54PNC"
+			(at 304.8 294.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 304.8 294.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 304.8 294.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "22585876"
+			(at 304.8 294.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0076USD"
+			(at 304.8 294.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rated" "50V"
+			(at 304.8 294.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
 			(at 304.8 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -33380,7 +33956,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 168.402 359.41 90)
 			(hide yes)
 			(show_name no)
@@ -33391,7 +33967,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4701t5e_C23162.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25900.html"
 			(at 170.18 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -33402,7 +33978,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 170.18 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -33413,7 +33989,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C25900"
 			(at 170.18 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -33424,7 +34000,7 @@
 				)
 			)
 		)
-		(property "Stock" "18931182"
+		(property "Stock" ""
 			(at 170.18 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -33435,7 +34011,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0011USD"
 			(at 170.18 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -33512,7 +34088,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF4701T5E"
+		(property "Part" "0402WGF4701TCE"
 			(at 170.18 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -33534,7 +34110,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 170.18 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -34290,7 +34866,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 272.288 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34300,7 +34876,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 274.828 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -34311,7 +34887,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 273.05 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -34322,7 +34898,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 273.05 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -34333,7 +34909,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 273.05 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -34344,7 +34920,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 273.05 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -34355,7 +34931,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 273.05 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -34432,7 +35008,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 273.05 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -34443,7 +35019,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 273.812 86.868 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35387,7 +35963,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 367.792 74.422 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35397,7 +35973,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 364.49 75.438 90)
 			(hide yes)
 			(show_name no)
@@ -35408,7 +35984,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 364.49 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -35419,7 +35995,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 364.49 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -35430,7 +36006,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 364.49 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -35441,7 +36017,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 364.49 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -35452,7 +36028,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 364.49 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -35529,7 +36105,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 364.49 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -35540,7 +36116,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 366.522 72.898 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35629,7 +36205,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 280.67 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -35640,7 +36216,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
 			(at 280.67 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -35651,7 +36227,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 280.67 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -35662,7 +36238,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C22775"
+		(property "Part" "0402WGF1000TCE"
+			(at 280.67 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 280.67 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 280.67 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 280.67 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0012USD"
+			(at 280.67 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 280.67 358.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25076"
 			(at 280.67 358.14 0)
 			(hide yes)
 			(show_name no)
@@ -35866,7 +36496,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uF 16V"
+		(property "Value" "4.7uF 10V"
 			(at 353.06 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35877,7 +36507,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 348.742 161.29 90)
 			(hide yes)
 			(show_name no)
@@ -35888,7 +36518,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C19666.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C23733.html"
 			(at 350.52 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -35899,7 +36529,7 @@
 				)
 			)
 		)
-		(property "Description" "4.7uF 16V X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "10V 4.7uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 350.52 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -35910,7 +36540,25 @@
 				)
 			)
 		)
-		(property "LCSC" "C19666"
+		(property "Stock" "3700532"
+			(at 350.52 161.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0192USD"
+			(at 350.52 161.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23733"
 			(at 350.52 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -35987,7 +36635,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A475KO8NNNC"
+		(property "Part" "CL05A475MP5NRNC"
 			(at 350.52 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -35998,7 +36646,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "16V"
+		(property "Voltage Rated" "10V"
 			(at 353.06 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36660,7 +37308,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 412.75 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -36671,7 +37319,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C11702.html"
 			(at 412.75 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -36682,7 +37330,7 @@
 				)
 			)
 		)
-		(property "Description" "Balanced mic bias: MK_WEST_N (capsule -) return to GND, matches the 1k feed resistor"
+		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 412.75 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -36693,7 +37341,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "Part" "0402WGF1001TCE"
+			(at 412.75 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 412.75 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 412.75 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 412.75 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0011USD"
+			(at 412.75 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 412.75 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 412.75 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -36827,7 +37529,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 236.982 359.41 90)
 			(hide yes)
 			(show_name no)
@@ -36838,7 +37540,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4701t5e_C23162.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25900.html"
 			(at 238.76 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -36849,7 +37551,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 238.76 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -36860,7 +37562,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C25900"
 			(at 238.76 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -36871,7 +37573,7 @@
 				)
 			)
 		)
-		(property "Stock" "18931182"
+		(property "Stock" ""
 			(at 238.76 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -36882,7 +37584,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0011USD"
 			(at 238.76 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -36959,7 +37661,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF4701T5E"
+		(property "Part" "0402WGF4701TCE"
 			(at 238.76 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -36981,7 +37683,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 238.76 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -37083,7 +37785,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 367.792 99.822 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37093,7 +37795,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 364.49 100.838 90)
 			(hide yes)
 			(show_name no)
@@ -37104,7 +37806,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 364.49 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -37115,7 +37817,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 364.49 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -37126,7 +37828,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 364.49 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -37137,7 +37839,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 364.49 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -37148,7 +37850,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 364.49 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -37225,7 +37927,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 364.49 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -37236,7 +37938,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 366.522 98.298 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37326,7 +38028,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 183.642 359.41 90)
 			(hide yes)
 			(show_name no)
@@ -37337,7 +38039,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4701t5e_C23162.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25900.html"
 			(at 185.42 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -37348,7 +38050,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 185.42 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -37359,7 +38061,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C25900"
 			(at 185.42 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -37370,7 +38072,7 @@
 				)
 			)
 		)
-		(property "Stock" "18931182"
+		(property "Stock" ""
 			(at 185.42 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -37381,7 +38083,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0011USD"
 			(at 185.42 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -37458,7 +38160,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF4701T5E"
+		(property "Part" "0402WGF4701TCE"
 			(at 185.42 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -37480,7 +38182,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 185.42 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -37892,7 +38594,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 405.384 99.568 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37902,7 +38604,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 404.368 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -37913,7 +38615,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 402.59 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -37924,7 +38626,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 402.59 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -37935,7 +38637,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 402.59 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -37946,7 +38648,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 402.59 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -37957,7 +38659,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 402.59 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -38034,7 +38736,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 402.59 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -38045,7 +38747,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 403.86 96.012 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38135,7 +38837,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 402.082 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -38146,7 +38848,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1001t5e_C21190.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C11702.html"
 			(at 403.86 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -38157,7 +38859,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 403.86 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -38168,7 +38870,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C11702"
 			(at 403.86 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -38179,7 +38881,7 @@
 				)
 			)
 		)
-		(property "Stock" "39600858"
+		(property "Stock" ""
 			(at 403.86 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -38190,7 +38892,7 @@
 				)
 			)
 		)
-		(property "Price" "0.005USD"
+		(property "Price" "0.0011USD"
 			(at 403.86 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -38267,7 +38969,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1001T5E"
+		(property "Part" "0402WGF1001TCE"
 			(at 403.86 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -38289,7 +38991,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 403.86 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -38632,7 +39334,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 280.67 342.9 0)
 			(hide yes)
 			(show_name no)
@@ -38643,7 +39345,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25105.html"
 			(at 280.67 342.9 0)
 			(hide yes)
 			(show_name no)
@@ -38654,7 +39356,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 33Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 280.67 342.9 0)
 			(hide yes)
 			(show_name no)
@@ -38665,7 +39367,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C23140"
+		(property "Part" "0402WGF330JTCE"
+			(at 280.67 342.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 280.67 342.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 280.67 342.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 280.67 342.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.001USD"
+			(at 280.67 342.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 280.67 342.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25105"
 			(at 280.67 342.9 0)
 			(hide yes)
 			(show_name no)
@@ -39300,7 +40056,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 176.022 359.41 90)
 			(hide yes)
 			(show_name no)
@@ -39311,7 +40067,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4701t5e_C23162.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25900.html"
 			(at 177.8 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -39322,7 +40078,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 177.8 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -39333,7 +40089,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C25900"
 			(at 177.8 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -39344,7 +40100,7 @@
 				)
 			)
 		)
-		(property "Stock" "18931182"
+		(property "Stock" ""
 			(at 177.8 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -39355,7 +40111,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0011USD"
 			(at 177.8 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -39432,7 +40188,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF4701T5E"
+		(property "Part" "0402WGF4701TCE"
 			(at 177.8 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -39454,7 +40210,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 177.8 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -39566,7 +40322,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 280.67 346.71 0)
 			(hide yes)
 			(show_name no)
@@ -39577,7 +40333,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25105.html"
 			(at 280.67 346.71 0)
 			(hide yes)
 			(show_name no)
@@ -39588,7 +40344,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 33Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 280.67 346.71 0)
 			(hide yes)
 			(show_name no)
@@ -39599,7 +40355,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C23140"
+		(property "Part" "0402WGF330JTCE"
+			(at 280.67 346.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 280.67 346.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 280.67 346.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 280.67 346.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.001USD"
+			(at 280.67 346.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 280.67 346.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25105"
 			(at 280.67 346.71 0)
 			(hide yes)
 			(show_name no)
@@ -39876,7 +40686,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 309.372 102.362 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39886,7 +40696,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 306.07 103.378 90)
 			(hide yes)
 			(show_name no)
@@ -39897,7 +40707,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 306.07 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -39908,7 +40718,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 306.07 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -39919,7 +40729,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 306.07 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -39930,7 +40740,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 306.07 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -39941,7 +40751,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 306.07 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -40018,7 +40828,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 306.07 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -40029,7 +40839,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 308.102 100.838 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40710,7 +41520,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 101.6 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -40721,7 +41531,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25744.html"
 			(at 101.6 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -40732,7 +41542,7 @@
 				)
 			)
 		)
-		(property "Description" "CH224K PG open-drain pull-up"
+		(property "Description" "-55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 101.6 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -40743,7 +41553,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "Part" "0402WGF1002TCE"
+			(at 101.6 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 101.6 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 101.6 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 101.6 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0029USD"
+			(at 101.6 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 101.6 121.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 101.6 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -40801,7 +41665,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 198.882 359.41 90)
 			(hide yes)
 			(show_name no)
@@ -40812,7 +41676,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4701t5e_C23162.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25900.html"
 			(at 200.66 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -40823,7 +41687,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 200.66 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -40834,7 +41698,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C25900"
 			(at 200.66 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -40845,7 +41709,7 @@
 				)
 			)
 		)
-		(property "Stock" "18931182"
+		(property "Stock" ""
 			(at 200.66 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -40856,7 +41720,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0011USD"
 			(at 200.66 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -40933,7 +41797,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF4701T5E"
+		(property "Part" "0402WGF4701TCE"
 			(at 200.66 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -40955,7 +41819,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 200.66 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -41377,7 +42241,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 483.362 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -41388,7 +42252,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1003t5e_C25803.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25741.html"
 			(at 485.14 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -41399,7 +42263,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 485.14 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -41410,7 +42274,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25803"
+		(property "LCSC" "C25741"
 			(at 485.14 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -41421,7 +42285,7 @@
 				)
 			)
 		)
-		(property "Stock" "12763435"
+		(property "Stock" ""
 			(at 485.14 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -41509,7 +42373,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1003T5E"
+		(property "Part" "0402WGF1003TCE"
 			(at 485.14 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -41531,7 +42395,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 485.14 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -41643,7 +42507,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 364.49 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -41654,7 +42518,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25117.html"
 			(at 364.49 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -41665,7 +42529,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 470Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 364.49 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -41676,7 +42540,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C23179"
+		(property "Part" "0402WGF4700TCE"
+			(at 364.49 337.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 364.49 337.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 364.49 337.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 364.49 337.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.001USD"
+			(at 364.49 337.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 364.49 337.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25117"
 			(at 364.49 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -41756,7 +42674,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 433.07 56.642 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41766,7 +42684,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 432.308 58.42 90)
 			(hide yes)
 			(show_name no)
@@ -41777,7 +42695,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 430.53 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -41788,7 +42706,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 430.53 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -41799,7 +42717,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 430.53 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -41810,7 +42728,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 430.53 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -41821,7 +42739,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 430.53 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -41898,7 +42816,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 430.53 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -41909,7 +42827,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 431.8 55.372 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42309,7 +43227,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 80.772 187.96 90)
 			(hide yes)
 			(show_name no)
@@ -42320,7 +43238,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1002t5e_C25804.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25744.html"
 			(at 82.55 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -42331,7 +43249,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 82.55 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -42342,7 +43260,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25744"
 			(at 82.55 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -42353,7 +43271,7 @@
 				)
 			)
 		)
-		(property "Stock" "42116871"
+		(property "Stock" ""
 			(at 82.55 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -42364,7 +43282,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0029USD"
 			(at 82.55 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -42441,7 +43359,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1002T5E"
+		(property "Part" "0402WGF1002TCE"
 			(at 82.55 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -42463,7 +43381,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 82.55 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -42884,7 +43802,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 280.67 354.33 0)
 			(hide yes)
 			(show_name no)
@@ -42895,7 +43813,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25076.html"
 			(at 280.67 354.33 0)
 			(hide yes)
 			(show_name no)
@@ -42906,7 +43824,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" "-55℃~+155℃ 100Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 280.67 354.33 0)
 			(hide yes)
 			(show_name no)
@@ -42917,7 +43835,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C22775"
+		(property "Part" "0402WGF1000TCE"
+			(at 280.67 354.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 280.67 354.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 280.67 354.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 280.67 354.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0012USD"
+			(at 280.67 354.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 280.67 354.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25076"
 			(at 280.67 354.33 0)
 			(hide yes)
 			(show_name no)
@@ -42976,7 +43948,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 111.252 204.47 90)
 			(hide yes)
 			(show_name no)
@@ -42987,7 +43959,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1003t5e_C25803.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25741.html"
 			(at 113.03 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -42998,7 +43970,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 113.03 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -43009,7 +43981,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25803"
+		(property "LCSC" "C25741"
 			(at 113.03 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -43020,7 +43992,7 @@
 				)
 			)
 		)
-		(property "Stock" "12763435"
+		(property "Stock" ""
 			(at 113.03 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -43108,7 +44080,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1003T5E"
+		(property "Part" "0402WGF1003TCE"
 			(at 113.03 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -43130,7 +44102,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 113.03 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -43321,7 +44293,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 397.51 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -43332,7 +44304,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C11702.html"
 			(at 397.51 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -43343,7 +44315,7 @@
 				)
 			)
 		)
-		(property "Description" "Balanced mic bias: MK_EAST_N (capsule -) return to GND, matches the 1k feed resistor"
+		(property "Description" "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 397.51 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -43354,7 +44326,61 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "Part" "0402WGF1001TCE"
+			(at 397.51 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 397.51 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 397.51 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" ""
+			(at 397.51 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Price" "0.0011USD"
+			(at 397.51 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power(Watts)" "62.5mW"
+			(at 397.51 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
 			(at 397.51 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -43412,7 +44438,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 214.122 359.41 90)
 			(hide yes)
 			(show_name no)
@@ -43423,7 +44449,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4701t5e_C23162.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25900.html"
 			(at 215.9 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -43434,7 +44460,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 215.9 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -43445,7 +44471,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C25900"
 			(at 215.9 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -43456,7 +44482,7 @@
 				)
 			)
 		)
-		(property "Stock" "18931182"
+		(property "Stock" ""
 			(at 215.9 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -43467,7 +44493,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0011USD"
 			(at 215.9 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -43544,7 +44570,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF4701T5E"
+		(property "Part" "0402WGF4701TCE"
 			(at 215.9 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -43566,7 +44592,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 215.9 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -43997,7 +45023,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 206.502 359.41 90)
 			(hide yes)
 			(show_name no)
@@ -44008,7 +45034,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf4701t5e_C23162.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25900.html"
 			(at 208.28 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -44019,7 +45045,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 208.28 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -44030,7 +45056,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C25900"
 			(at 208.28 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -44041,7 +45067,7 @@
 				)
 			)
 		)
-		(property "Stock" "18931182"
+		(property "Stock" ""
 			(at 208.28 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -44052,7 +45078,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0011USD"
 			(at 208.28 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -44129,7 +45155,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF4701T5E"
+		(property "Part" "0402WGF4701TCE"
 			(at 208.28 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -44151,7 +45177,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 208.28 359.41 0)
 			(hide yes)
 			(show_name no)
@@ -44419,7 +45445,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:R_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
 			(at 144.272 190.5 90)
 			(hide yes)
 			(show_name no)
@@ -44430,7 +45456,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1002t5e_C25804.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C25744.html"
 			(at 146.05 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -44441,7 +45467,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
 			(at 146.05 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -44452,7 +45478,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25744"
 			(at 146.05 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -44463,7 +45489,7 @@
 				)
 			)
 		)
-		(property "Stock" "42116871"
+		(property "Stock" ""
 			(at 146.05 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -44474,7 +45500,7 @@
 				)
 			)
 		)
-		(property "Price" "0.004USD"
+		(property "Price" "0.0029USD"
 			(at 146.05 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -44551,7 +45577,7 @@
 				)
 			)
 		)
-		(property "Part" "0603WAF1002T5E"
+		(property "Part" "0402WGF1002TCE"
 			(at 146.05 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -44573,7 +45599,7 @@
 				)
 			)
 		)
-		(property "Power(Watts)" "100mW"
+		(property "Power(Watts)" "62.5mW"
 			(at 146.05 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -44828,7 +45854,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF 50V"
+		(property "Value" "1uF 25V"
 			(at 367.792 100.838 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44838,7 +45864,7 @@
 				)
 			)
 		)
-		(property "Footprint" "sthymuli_jlc:C_0603_1608Metric"
+		(property "Footprint" "sthymuli_jlc:C_0402_1005Metric"
 			(at 364.49 103.378 90)
 			(hide yes)
 			(show_name no)
@@ -44849,7 +45875,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C52923.html"
 			(at 364.49 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -44860,7 +45886,7 @@
 				)
 			)
 		)
-		(property "Description" "50V 1uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 364.49 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -44871,7 +45897,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C52923"
 			(at 364.49 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -44882,7 +45908,7 @@
 				)
 			)
 		)
-		(property "Stock" "11535980"
+		(property "Stock" ""
 			(at 364.49 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -44893,7 +45919,7 @@
 				)
 			)
 		)
-		(property "Price" "0.008USD"
+		(property "Price" "0.0143USD"
 			(at 364.49 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -44970,7 +45996,7 @@
 				)
 			)
 		)
-		(property "Part" "CL10A105KB8NNNC"
+		(property "Part" "CL05A105KA5NQNC"
 			(at 364.49 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -44981,7 +46007,7 @@
 				)
 			)
 		)
-		(property "Voltage Rated" "50V"
+		(property "Voltage Rated" "25V"
 			(at 366.522 102.362 90)
 			(show_name no)
 			(do_not_autoplace no)
