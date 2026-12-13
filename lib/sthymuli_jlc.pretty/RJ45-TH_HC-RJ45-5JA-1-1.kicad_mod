@@ -40,4 +40,5 @@
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 180))
 	)
+	(fp_poly (pts (xy -8.65 -4.97) (xy 8.65 -4.97) (xy 8.65 0.69) (xy 9.8 0.69) (xy 9.8 3.99) (xy 8.65 3.99) (xy 8.65 9.69) (xy -8.65 9.69) (xy -8.65 3.99) (xy -9.8 3.99) (xy -9.8 0.69) (xy -8.65 0.69)) (stroke (width 0.05) (type solid)) (fill no) (layer F.CrtYd))
 )

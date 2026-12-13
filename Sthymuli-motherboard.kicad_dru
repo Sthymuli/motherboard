@@ -21,3 +21,19 @@
 (rule gnd_one_spoke_ok
   (condition "A.Type == 'Pad' && A.NetName == 'GND' && (A.memberOfFootprint('C101') || A.memberOfFootprint('R106') || A.memberOfFootprint('J101') || A.memberOfFootprint('FPC101'))")
   (constraint min_resolved_spokes 1))
+# SW101 (B) side tabs reach the J101 shell outline (copper gap 0.61 mm); both parts are user-locked
+(rule sw101_vs_j101_courtyard
+  (condition "(A.Reference == 'SW101' && B.Reference == 'J101') || (A.Reference == 'J101' && B.Reference == 'SW101')")
+  (constraint courtyard_clearance (min -1mm)))
+# J101 shield tab and RJ101 shield pin 13 courtyards touch by 0.07 mm (GND-GND copper gap 0.52 mm); both user-locked
+(rule j101_vs_rj101_courtyard
+  (condition "(A.Reference == 'J101' && B.Reference == 'RJ101') || (A.Reference == 'RJ101' && B.Reference == 'J101')")
+  (constraint courtyard_clearance (min -1mm)))
+# R124 pad 2 is tied straight onto RJ101 pin 11 (LED); the pin hole sits 0.15 mm into its courtyard (pin 12, R309 and +5V vias leave no room)
+(rule r124_on_rj101_pin11
+  (condition "(A.Reference == 'R124' && B.Reference == 'RJ101') || (A.Reference == 'RJ101' && B.Reference == 'R124')")
+  (constraint courtyard_clearance (min -1mm)))
+# RJ101 plastic locating peg (NPTH, no copper) lies in the antenna-clearance band of the U102 courtyard; both user-locked
+(rule rj101_peg_in_u102_antenna_band
+  (condition "(A.Reference == 'RJ101' && B.Reference == 'U102') || (A.Reference == 'U102' && B.Reference == 'RJ101')")
+  (constraint courtyard_clearance (min -1mm)))
