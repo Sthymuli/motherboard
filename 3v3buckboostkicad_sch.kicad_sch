@@ -1135,6 +1135,10 @@
 		(color 0 0 0 0)
 		(uuid "d97a7ace-b3ef-4a59-8845-899dfec06996")
 	)
+	(no_connect
+		(at 149.86 74.93)
+		(uuid "2565c86d-733f-43de-a5dc-7b0d07a9f9ab")
+	)
 	(wire
 		(pts
 			(xy 139.7 74.93) (xy 139.7 73.66)
@@ -1626,6 +1630,8 @@
 		(property "Part" "0402WGF1003TCE"
 			(at 104.14 69.85 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1635,6 +1641,8 @@
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 104.14 69.85 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1644,6 +1652,8 @@
 		(property "Class" "Basic Component"
 			(at 104.14 69.85 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1653,6 +1663,8 @@
 		(property "Stock" ""
 			(at 104.14 69.85 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1662,6 +1674,8 @@
 		(property "Price" "0.004USD"
 			(at 104.14 69.85 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1671,6 +1685,8 @@
 		(property "Power(Watts)" "62.5mW"
 			(at 104.14 69.85 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2192,6 +2208,8 @@
 		(property "Part" "0402WGF1001TCE"
 			(at 95.25 66.04 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2201,6 +2219,8 @@
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 95.25 66.04 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2210,6 +2230,8 @@
 		(property "Class" "Basic Component"
 			(at 95.25 66.04 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2219,6 +2241,8 @@
 		(property "Stock" ""
 			(at 95.25 66.04 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2228,6 +2252,8 @@
 		(property "Price" "0.0011USD"
 			(at 95.25 66.04 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2237,6 +2263,8 @@
 		(property "Power(Watts)" "62.5mW"
 			(at 95.25 66.04 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3304,9 +3332,5 @@
 				)
 			)
 		)
-	)
-	(no_connect
-		(at 149.86 74.93)
-		(uuid "2565c86d-733f-43de-a5dc-7b0d07a9f9ab")
 	)
 )

@@ -2141,6 +2141,8 @@
 		(property "Part" "0402WGF2001TCE"
 			(at 205.74 93.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2150,6 +2152,8 @@
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 205.74 93.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2159,6 +2163,8 @@
 		(property "Class" "Basic Component"
 			(at 205.74 93.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2168,6 +2174,8 @@
 		(property "Stock" ""
 			(at 205.74 93.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2177,6 +2185,8 @@
 		(property "Price" "0.0008USD"
 			(at 205.74 93.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2186,6 +2196,8 @@
 		(property "Power(Watts)" "62.5mW"
 			(at 205.74 93.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2384,6 +2396,8 @@
 		(property "Part" "CL05B104KB54PNC"
 			(at 223.52 91.44 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2393,6 +2407,8 @@
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 223.52 91.44 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2402,6 +2418,8 @@
 		(property "Class" "Basic Component"
 			(at 223.52 91.44 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2411,6 +2429,8 @@
 		(property "Stock" "22585876"
 			(at 223.52 91.44 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2420,6 +2440,8 @@
 		(property "Price" "0.0076USD"
 			(at 223.52 91.44 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2429,6 +2451,8 @@
 		(property "Voltage Rated" "50V"
 			(at 223.52 91.44 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3240,6 +3264,8 @@
 		(property "Part" "0402WGF1003TCE"
 			(at 213.36 93.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3249,6 +3275,8 @@
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 213.36 93.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3258,6 +3286,8 @@
 		(property "Class" "Basic Component"
 			(at 213.36 93.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3267,6 +3297,8 @@
 		(property "Stock" ""
 			(at 213.36 93.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3276,6 +3308,8 @@
 		(property "Price" "0.004USD"
 			(at 213.36 93.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3285,6 +3319,8 @@
 		(property "Power(Watts)" "62.5mW"
 			(at 213.36 93.98 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3672,6 +3708,8 @@
 		(property "Part" "0402WGF1003TCE"
 			(at 213.36 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3681,6 +3719,8 @@
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 213.36 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3690,6 +3730,8 @@
 		(property "Class" "Basic Component"
 			(at 213.36 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3699,6 +3741,8 @@
 		(property "Stock" ""
 			(at 213.36 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3708,6 +3752,8 @@
 		(property "Price" "0.004USD"
 			(at 213.36 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3717,6 +3763,8 @@
 		(property "Power(Watts)" "62.5mW"
 			(at 213.36 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3849,6 +3897,8 @@
 		(property "Part" "CL05B104KB54PNC"
 			(at 144.78 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3858,6 +3908,8 @@
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 144.78 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3867,6 +3919,8 @@
 		(property "Class" "Basic Component"
 			(at 144.78 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3876,6 +3930,8 @@
 		(property "Stock" "22585876"
 			(at 144.78 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3885,6 +3941,8 @@
 		(property "Price" "0.0076USD"
 			(at 144.78 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3894,6 +3952,8 @@
 		(property "Voltage Rated" "50V"
 			(at 144.78 81.28 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4149,6 +4209,8 @@
 		(property "Part" "0402WGF1000TCE"
 			(at 144.78 58.42 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4158,6 +4220,8 @@
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
 			(at 144.78 58.42 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4167,6 +4231,8 @@
 		(property "Class" "Basic Component"
 			(at 144.78 58.42 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4176,6 +4242,8 @@
 		(property "Stock" ""
 			(at 144.78 58.42 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4185,6 +4253,8 @@
 		(property "Price" "0.0012USD"
 			(at 144.78 58.42 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4194,6 +4264,8 @@
 		(property "Power(Watts)" "62.5mW"
 			(at 144.78 58.42 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
