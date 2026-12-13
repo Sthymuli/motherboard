@@ -91,3 +91,51 @@ These plug into the RJ45 in the center:
 * 2 DC motor channels (the motor driver is on the add-on board, not on the motherboard)
 * LEDs
 * IR proximity sensor / analog pin for sensing
+
+## Cost estimate (JLCPCB, 2026-12-13)
+
+One robot set is 1 motherboard + 4 [cardinal boards](../Sthymuli-cardinalboard) (one per side). Order totals in USD, before shipping, VAT and duties.
+
+| Robot sets | 1* | 3 | 5 | 10 | 20 | 50 | 100 | 1000 |
+|---|---|---|---|---|---|---|---|---|
+| **Motherboard** (count) | 2 | 3 | 5 | 10 | 20 | 50 | 100 | 1000 |
+| PCB, 6 layers (estimate) | 32 | 32 | 32 | 45 | 68 | 125 | 210 | 1 550 |
+| Parts | 49 | 67 | 105 | 186 | 358 | 778 | 1 423 | 12 345 |
+| Assembly | 179 | 181 | 184 | 192 | 208 | 255 | 331 | 1 480 |
+| **Cardinal board** (count) | 4 | 12 | 20 | 40 | 80 | 200 | 400 | 4000 |
+| PCB, 2 layers (estimate) | 7 | 10 | 13 | 22 | 38 | 75 | 130 | 950 |
+| Parts | 47 | 121 | 198 | 346 | 684 | 1 521 | 3 037 | 29 073 |
+| Assembly | 100 | 104 | 108 | 119 | 139 | 201 | 304 | 2 157 |
+| **Total** | **414** | **515** | **641** | **909** | **1 495** | **2 956** | **5 435** | **47 554** |
+| **Per robot** | 414 | 172 | 128 | 91 | 75 | 59 | 54 | 47.6 |
+| One motherboard | 130 | 93 | 64 | 42 | 32 | 23 | 19.6 | 15.4 |
+| One cardinal board | 38.6 | 19.6 | 16.0 | 12.2 | 10.8 | 9.0 | 8.7 | 8.0 |
+
+\* JLC assembles at least 2 boards, so ordering 1 set gets you 2 motherboards.
+
+How the figures were made:
+
+* **Parts:** live JLC/LCSC prices on 2026-12-13, bought at JLC's minimum order quantity plus attrition.
+* **Assembly:** Standard PCBA, because both boards have parts on both sides plus through-hole parts. Fees are from the [JLC PCBA price page](https://jlcpcb.com/help/article/pcb-assembly-price) (Oct 2026).
+  * Setup, double-sided: $51.12.
+  * Stencil: $16.42.
+  * SMT: $0.0016 per joint, with a minimum of $0.48 per board. Joints per board: 618 (motherboard), 173 (cardinal board).
+  * Hand soldering: $0.0164 per joint plus $3.58 per order. Through-hole joints per board: 36 (motherboard, USB-C and RJ45), 2 (cardinal board, 18650 holder).
+  * Feeder loading: $1.53 per unique part.
+* **PCBs:** estimates, not a live quote. Check on the JLC quote page.
+  * Motherboard: 6 layers, 102 × 38 mm, ENIG, via-in-pad (free on 6+ layers).
+  * Cardinal board: 2 layers, 140 × 45 mm panel including the sensor board.
+* **Not included:** shipping, VAT, duties, X-ray and fixture fees, batteries, enclosure.
+
+Main cost drivers:
+
+* **Small runs:** about $274 of fixed fees per batch (setup, stencil and feeder loading for the two orders).
+* **Motherboard parts, about $14 per board at volume:** ESP32-S3-WROOM-1-N16, then LM74700, TPS61088 and the USB-C connector.
+* **Cardinal board parts, about $7.6 per board, so about $30 per robot:** the VL53L5CX alone costs $4.8–7.2 per board, the largest single cost in the set.
+* **Panelising the cardinal board:** 4 boards per panel would avoid the $0.48 per-board SMT minimum (about $800 at 1000 sets).
+
+Stock at JLC on 2026-12-13:
+
+* **Out of stock:** CH224K (C970725), BAT54WS (C7502694) and APDS-9960 (C93222). Replace them with in-stock parts before ordering.
+* **Short from 100 sets:** WSD20100DN56, the 47 mΩ shunt (C859912) and the SMD header (C5242198).
+* **Short at 1000 sets:** USB-C, XKB5858, VL53L5CX and the 18650 holder.
