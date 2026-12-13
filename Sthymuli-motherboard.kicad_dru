@@ -5,3 +5,19 @@
 (rule cc_vs_j101_pads
   (condition "(A.NetName == 'Net-(J101-CC1)' || A.NetName == 'Net-(J101-CC2)') && B.memberOfFootprint('J101')")
   (constraint clearance (min 0.15mm)))
+# U501 QFN footprint: exposed GND pad 21 is 0.17 mm from pads 1 and 10 by design (fab min 0.15)
+(rule u501_own_pads
+  (condition "A.memberOfFootprint('U501') && B.memberOfFootprint('U501')")
+  (constraint clearance (min 0.15mm)))
+# D106 sits in the antenna-clearance band of the U102 courtyard, ~6 mm outside the module body
+(rule d106_in_u102_antenna_band
+  (condition "(A.Reference == 'D106' && B.Reference == 'U102') || (A.Reference == 'U102' && B.Reference == 'D106')")
+  (constraint courtyard_clearance (min -10mm)))
+# GND pads of bulk caps / SMA diode with only one side open to the pour: solid connection
+(rule gnd_solid_power_parts
+  (condition "A.Type == 'Pad' && A.NetName == 'GND' && (A.memberOfFootprint('C501') || A.memberOfFootprint('C502') || A.memberOfFootprint('C306') || A.memberOfFootprint('C134') || A.memberOfFootprint('D302'))")
+  (constraint zone_connection solid))
+# 0402 GND pads, USB-C shield (thermals on the other layers) and FPC GND pin: one spoke is enough
+(rule gnd_one_spoke_ok
+  (condition "A.Type == 'Pad' && A.NetName == 'GND' && (A.memberOfFootprint('C101') || A.memberOfFootprint('R106') || A.memberOfFootprint('J101') || A.memberOfFootprint('FPC101'))")
+  (constraint min_resolved_spokes 1))
