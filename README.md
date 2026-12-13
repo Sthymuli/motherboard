@@ -17,6 +17,12 @@ Regenerated automatically by the [export workflow](.github/workflows/export.yml)
 * [Layout (PDF, one page per layer)](exports/Sthymuli-motherboard_layout.pdf)
 * [3D model (STEP)](exports/Sthymuli-motherboard.step), with only the parts placed on the board
 * [3D render, top](exports/Sthymuli-motherboard_3d_top.png) / [bottom](exports/Sthymuli-motherboard_3d_bottom.png)
+* JLCPCB fabrication files:
+  * [Gerbers + drill files (zip)](exports/Sthymuli-motherboard_gerbers.zip), 6 layers
+  * [BOM (CSV)](exports/Sthymuli-motherboard_bom.csv): Comment, Designator, Footprint, LCSC Part #, Quantity
+  * [Placement / CPL (CSV)](exports/Sthymuli-motherboard_cpl.csv): Designator, Mid X, Mid Y, Rotation, Layer; only the parts in the BOM
+
+  Check part rotations in JLC's placement preview before ordering. KiCad and JLC sometimes use a different 0° for the same package.
 
 To run the same export locally: `scripts/export.sh` (see the comment at the top of the script for the Flatpak KiCad variant).
 
