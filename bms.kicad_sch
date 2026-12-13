@@ -471,7 +471,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C168763"
+			(property "LCSC" "C168763"
 				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -704,7 +704,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "*polyfuse* *PTC*"
+			(property "ki_fp_filters" "*polyfuse* *PTC* F1812*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)

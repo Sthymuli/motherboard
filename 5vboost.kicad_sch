@@ -356,7 +356,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C45783"
+			(property "LCSC" "C45783"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -547,7 +547,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C167228"
+			(property "LCSC" "C167228"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -878,7 +878,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C55136"
+			(property "LCSC" "C55136"
 				(at 0 -26.67 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1108,7 +1108,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C87357"
+			(property "LCSC" "C87357"
 				(at 0 -41.91 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4293,17 +4293,6 @@
 		)
 		(property "MPN" "SY6280AAC"
 			(at 46.99 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C55136"
-			(at 44.45 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

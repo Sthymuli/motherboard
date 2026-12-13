@@ -83,7 +83,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2915527"
+		(property "LCSC" "C2915527"
 			(at 0 -35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -482,7 +482,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C9386"
+		(property "LCSC" "C9386"
 			(at 0 -26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -910,7 +910,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C262721"
+		(property "LCSC" "C262721"
 			(at 0 -43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1345,7 +1345,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C20917"
+		(property "LCSC" "C20917"
 			(at 0 -22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1638,7 +1638,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C5224296"
+		(property "LCSC" "C5224296"
 			(at 0 -22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2045,7 +2045,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C5290175"
+		(property "LCSC" "C5290175"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2236,7 +2236,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C970725"
+		(property "LCSC" "C970725"
 			(at 0 -29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2552,7 +2552,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C45783"
+		(property "LCSC" "C45783"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2743,7 +2743,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2889049"
+		(property "LCSC" "C2889049"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2909,7 +2909,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C840499"
+		(property "LCSC" "C840499"
 			(at 0 -22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3218,7 +3218,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C365743"
+		(property "LCSC" "C365743"
 			(at 0 -38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3941,7 +3941,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2913199"
+		(property "LCSC" "C2913199"
 			(at 0 -53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4822,7 +4822,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2856799"
+		(property "LCSC" "C2856799"
 			(at 0 -36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5203,7 +5203,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2830320"
+		(property "LCSC" "C2830320"
 			(at 0 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5440,7 +5440,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C167223"
+		(property "LCSC" "C167223"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5631,7 +5631,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C475520"
+		(property "LCSC" "C475520"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5822,7 +5822,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C167228"
+		(property "LCSC" "C167228"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6013,7 +6013,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C77091"
+		(property "LCSC" "C77091"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6204,7 +6204,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C3010562"
+		(property "LCSC" "C3010562"
 			(at 0 -26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6477,7 +6477,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C3000171"
+		(property "LCSC" "C3000171"
 			(at 0 -31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6922,7 +6922,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C168763"
+		(property "LCSC" "C168763"
 			(at 0 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7159,7 +7159,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C168764"
+		(property "LCSC" "C168764"
 			(at 0 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7396,7 +7396,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C91447"
+		(property "LCSC" "C91447"
 			(at 0 -22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7598,7 +7598,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C81632"
+		(property "LCSC" "C81632"
 			(at 0 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7931,7 +7931,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C18186315"
+		(property "LCSC" "C18186315"
 			(at 0 -19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8132,7 +8132,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C154643"
+		(property "LCSC" "C154643"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8286,7 +8286,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C967633"
+		(property "LCSC" "C967633"
 			(at 0 -25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8667,7 +8667,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C42371093"
+		(property "LCSC" "C42371093"
 			(at 0 -24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8818,7 +8818,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C910588"
+		(property "LCSC" "C910588"
 			(at 0 -22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9109,7 +9109,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C49451500"
+		(property "LCSC" "C49451500"
 			(at 0 -19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9263,7 +9263,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C705330"
+		(property "LCSC" "C705330"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9454,7 +9454,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C20812"
+		(property "LCSC" "C20812"
 			(at 0 -19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9645,7 +9645,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2892380"
+		(property "LCSC" "C2892380"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9811,7 +9811,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C558418"
+		(property "LCSC" "C558418"
 			(at 0 -27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10579,7 +10579,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C8678"
+		(property "LCSC" "C8678"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10758,7 +10758,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C22452"
+		(property "LCSC" "C22452"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10925,7 +10925,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C55136"
+		(property "LCSC" "C55136"
 			(at 0 -26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11155,7 +11155,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C130026"
+		(property "LCSC" "C130026"
 			(at 0 -31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11727,7 +11727,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C87357"
+		(property "LCSC" "C87357"
 			(at 0 -41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12223,7 +12223,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2845237"
+		(property "LCSC" "C2845237"
 			(at 0 -22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12532,7 +12532,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C318884"
+		(property "LCSC" "C318884"
 			(at 0 -22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12793,7 +12793,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C165948"
+		(property "LCSC" "C165948"
 			(at 0 -31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13199,7 +13199,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C7519"
+		(property "LCSC" "C7519"
 			(at 0 -25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13683,7 +13683,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C3178303"
+		(property "LCSC" "C3178303"
 			(at 0 -27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14118,7 +14118,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C114586"
+		(property "LCSC" "C114586"
 			(at 0 -19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14681,7 +14681,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C609791"
+		(property "LCSC" "C609791"
 			(at 0 -31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17388,7 +17388,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+		(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_* IND-SMD*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17566,7 +17566,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "*polyfuse* *PTC*"
+		(property "ki_fp_filters" "*polyfuse* *PTC* F1812*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17874,6 +17874,307 @@
 			)
 		)
 		(symbol "Q_NMOS_Depletion_GSD_1_1"
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "G"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Q_NMOS_GSD"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Q_NMOS_GSD"
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "N-MOSFET transistor, enhancement mode, gate/source/drain"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "NMOS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Q_NMOS_GSD_0_1"
+			(polyline
+				(pts
+					(xy 0.254 1.905) (xy 0.254 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 0) (xy -2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 2.286) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 0.508) (xy 0.762 -0.508)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.27) (xy 0.762 -2.286)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 1.651 0)
+				(radius 2.794)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy 2.54 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.54 1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 2.54 -1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Q_NMOS_GSD_1_1"
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -20314,7 +20615,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2941042"
+		(property "LCSC" "C2941042"
 			(at 0 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20540,7 +20841,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C461021"
+		(property "LCSC" "C461021"
 			(at 0 -22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20833,7 +21134,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C148213"
+		(property "LCSC" "C148213"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21000,7 +21301,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C151296"
+		(property "LCSC" "C151296"
 			(at 0 -17.78 0)
 			(show_name no)
 			(do_not_autoplace no)

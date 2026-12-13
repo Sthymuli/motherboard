@@ -340,7 +340,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C45783"
+			(property "LCSC" "C45783"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -527,7 +527,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_* IND-SMD*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -849,7 +849,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C2845237"
+			(property "LCSC" "C2845237"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1078,7 +1078,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "VALUE CHOICES - TPS63802 (U201, 2 A buck-boost)\n- VOUT = 0.5 V x (1 + R204/R205) = 0.5 x (1 + 511k/91k) = 3.31 V.  R205 <= 100k (TI recommendation).\n- EN = RAIL_EN directly (1.1 V rising threshold). No UVLO divider: the battery cut-off is done by firmware and the HY2112.\n- MODE must not float: R202 100k -> power-save by default.  ESP_BB_MODE (IO4) high via R201 1k forces PWM, e.g. while recording audio.\n- PG is open-drain: R203 100k pull-up to +3V3 (not used by firmware).\n- L201 0.47 uH PSPMAA0412-R47M-ANP (C705330): Isat 6 A, 21 mR (TI suggests XFL4015-471ME, 5.4 A).\n- C202 / C203 2 x 22 uF output: second cap for ToF / Wi-Fi load steps."
+	(text "VALUE CHOICES - TPS63802 (U201, 2 A buck-boost)\n- VOUT = 0.5 V x (1 + R204/R205) = 0.5 x (1 + 511k/91k) = 3.31 V.  R205 <= 100k (TI recommendation).\n- EN = RAIL_EN directly (1.1 V rising threshold). No UVLO divider: the battery cut-off is done by firmware and the HY2112.\n- MODE must not float: R202 100k -> power-save by default.  ESP_BB_MODE (IO4) high via R201 1k forces PWM, e.g. while recording audio.\n- PG is open-drain and not used: left unconnected (R203 pull-up removed).\n- L201 0.47 uH PSPMAA0412-R47M-ANP (C705330): Isat 6 A, 21 mR (TI suggests XFL4015-471ME, 5.4 A).\n- C202 / C203 2 x 22 uF output: second cap for ToF / Wi-Fi load steps."
 		(exclude_from_sim no)
 		(at 99.06 123.698 0)
 		(effects
@@ -1098,12 +1098,6 @@
 			)
 		)
 		(uuid "f3e0dff2-92ad-4ebe-8d7b-b8c8f33f3d13")
-	)
-	(junction
-		(at 161.29 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "09ce62bc-cf77-436a-aa16-cef9cbf339f6")
 	)
 	(junction
 		(at 111.76 99.06)
@@ -1210,26 +1204,6 @@
 			(type default)
 		)
 		(uuid "3284cd22-86f7-4b66-ae6e-54089598b141")
-	)
-	(wire
-		(pts
-			(xy 161.29 88.9) (xy 175.26 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34a182c5-c1ca-4ca7-aa1b-216331a8f2ef")
-	)
-	(wire
-		(pts
-			(xy 154.94 88.9) (xy 161.29 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36fe7e20-7162-4cbd-a0d7-6ce44b3cd198")
 	)
 	(wire
 		(pts
@@ -1363,16 +1337,6 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 86.36) (xy 161.29 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8bdb87fb-f242-40cb-b446-fa1c1f3361dc")
-	)
-	(wire
-		(pts
 			(xy 104.14 66.04) (xy 142.24 66.04)
 		)
 		(stroke
@@ -1400,16 +1364,6 @@
 			(type default)
 		)
 		(uuid "a7dc17e0-345c-474b-abb1-19b7e6a4c604")
-	)
-	(wire
-		(pts
-			(xy 149.86 74.93) (xy 149.86 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ade25fa2-2d09-42bb-9af6-0d047bb45bbb")
 	)
 	(wire
 		(pts
@@ -1503,16 +1457,6 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 72.39) (xy 154.94 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0c18d83-f5a0-4401-89cb-e5042075a4e0")
-	)
-	(wire
-		(pts
 			(xy 139.7 97.79) (xy 139.7 99.06)
 		)
 		(stroke
@@ -1520,16 +1464,6 @@
 			(type default)
 		)
 		(uuid "e9c02f2d-79ba-4d11-aea1-bf3ca6ac8693")
-	)
-	(wire
-		(pts
-			(xy 154.94 72.39) (xy 154.94 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec057768-7289-49db-a9e8-680f39101b1c")
 	)
 	(wire
 		(pts
@@ -1580,17 +1514,6 @@
 			(justify left bottom)
 		)
 		(uuid "7072cdfc-dc32-47e5-b6bf-30bd373cfe77")
-	)
-	(hierarchical_label "BB_PWR_GOOD"
-		(shape output)
-		(at 175.26 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0dbb0561-a760-4c0f-b4c4-0bc4a7207df0")
 	)
 	(hierarchical_label "ESP_BB_MODE"
 		(shape input)
@@ -2794,183 +2717,6 @@
 		)
 	)
 	(symbol
-		(lib_id "sthymuli_jlc:R")
-		(at 161.29 82.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5bcd0455-7cff-4b31-b12d-5b5115bf414a")
-		(property "Reference" "R203"
-			(at 164.74 81.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 165.29 83.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "sthymuli_jlc:R_0402_1005Metric"
-			(at 161.29 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C25741.html"
-			(at 161.29 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 161.29 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "0402WGF1003TCE"
-			(at 161.29 82.55 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 161.29 82.55 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Class" "Basic Component"
-			(at 161.29 82.55 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" ""
-			(at 161.29 82.55 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Price" "0.004USD"
-			(at 161.29 82.55 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power(Watts)" "62.5mW"
-			(at 161.29 82.55 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25741"
-			(at 161.29 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JSON_Ref" "R25"
-			(at 161.29 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "PG pull-up (optional)"
-			(at 161.29 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power_Section" "buckboost_3v3"
-			(at 161.29 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9989f93c-03a9-45a4-ab61-b7e089445c5f")
-		)
-		(pin "2"
-			(uuid "2e9964c7-cc36-45ee-94d8-5b8265fa4114")
-		)
-		(instances
-			(project "Sthymuli-motherboard"
-				(path "/a56c3281-40b7-4048-95ca-500415dc80a4/a05f1843-89db-4486-b283-0f4f337e7fb4"
-					(reference "R203")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 170.18 113.03 0)
 		(unit 1)
@@ -3360,82 +3106,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 161.29 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b04b9a54-8727-4c6f-b72c-1f6a7267fbb3")
-		(property "Reference" "#PWR0205"
-			(at 161.29 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 161.29 75.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 161.29 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 161.29 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0b66b6c4-792a-4a1c-b5f5-b79cd0c0206a")
-		)
-		(instances
-			(project "Sthymuli-motherboard"
-				(path "/a56c3281-40b7-4048-95ca-500415dc80a4/a05f1843-89db-4486-b283-0f4f337e7fb4"
-					(reference "#PWR0205")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "sthymuli_jlc:CL21A226MAQNNNE")
 		(at 180.34 106.68 270)
 		(unit 1)
@@ -3634,5 +3304,9 @@
 				)
 			)
 		)
+	)
+	(no_connect
+		(at 149.86 74.93)
+		(uuid "2565c86d-733f-43de-a5dc-7b0d07a9f9ab")
 	)
 )

@@ -733,7 +733,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C2915527"
+			(property "LCSC" "C2915527"
 				(at 0 -35.56 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1607,7 +1607,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C970725"
+			(property "LCSC" "C970725"
 				(at 0 -29.21 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2111,7 +2111,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C365743"
+			(property "LCSC" "C365743"
 				(at 0 -38.1 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4026,7 +4026,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C3000171"
+			(property "LCSC" "C3000171"
 				(at 0 -31.75 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5568,7 +5568,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C910588"
+			(property "LCSC" "C910588"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6055,6 +6055,307 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "sthymuli_jlc:Q_NMOS_GSD"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Q_NMOS_GSD"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "N-MOSFET transistor, enhancement mode, gate/source/drain"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "NMOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Q_NMOS_GSD_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Q_NMOS_GSD_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "sthymuli_jlc:R"
 			(pin_numbers
 				(hide yes)
@@ -6276,7 +6577,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C151296"
+			(property "LCSC" "C151296"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6443,7 +6744,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C558418"
+			(property "LCSC" "C558418"
 				(at 0 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7705,7 +8006,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C130026"
+			(property "LCSC" "C130026"
 				(at 0 -31.75 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9785,12 +10086,6 @@
 		(uuid "dc090dcb-7ab5-4742-8a6a-78c9069f0761")
 	)
 	(junction
-		(at 322.58 350.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dcb6cca0-b661-4dc6-8adf-bdae2bed6762")
-	)
-	(junction
 		(at 304.8 289.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9953,10 +10248,6 @@
 	(no_connect
 		(at 134.62 261.62)
 		(uuid "d78792a6-b6e5-469a-9851-c66d6af4b0c7")
-	)
-	(no_connect
-		(at 233.68 72.39)
-		(uuid "f01669bb-0052-45e9-868e-5e61a7eb4aa6")
 	)
 	(wire
 		(pts
@@ -10527,16 +10818,6 @@
 			(type default)
 		)
 		(uuid "18577d1c-41e8-4a70-9a37-8fbe2de3be42")
-	)
-	(wire
-		(pts
-			(xy 134.62 264.16) (xy 139.7 264.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18a3db37-0027-4e54-947e-9e0a81218c62")
 	)
 	(wire
 		(pts
@@ -11370,16 +11651,6 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 304.8) (xy 104.14 304.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43f2753e-fa83-49fc-81a9-60353530050d")
-	)
-	(wire
-		(pts
 			(xy 397.51 91.44) (xy 397.51 93.98)
 		)
 		(stroke
@@ -11900,16 +12171,6 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 302.26) (xy 137.16 302.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ac7bc8e-0a01-4b6c-900a-6f3bb17662a9")
-	)
-	(wire
-		(pts
 			(xy 368.3 96.52) (xy 378.46 96.52)
 		)
 		(stroke
@@ -12290,16 +12551,6 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 342.9) (xy 327.66 342.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "708026ce-9188-4652-b34e-7785cdad9423")
-	)
-	(wire
-		(pts
 			(xy 274.32 354.33) (xy 276.86 354.33)
 		)
 		(stroke
@@ -12577,16 +12828,6 @@
 			(type default)
 		)
 		(uuid "7b38a700-69cf-4894-9e93-4f18fef86425")
-	)
-	(wire
-		(pts
-			(xy 322.58 337.82) (xy 322.58 342.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b745142-960e-4916-8f7c-a20dacb71648")
 	)
 	(wire
 		(pts
@@ -13490,16 +13731,6 @@
 	)
 	(wire
 		(pts
-			(xy 322.58 350.52) (xy 327.66 350.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae872748-e007-47ad-bc4f-2d050b3563ad")
-	)
-	(wire
-		(pts
 			(xy 267.97 95.25) (xy 270.51 95.25)
 		)
 		(stroke
@@ -13597,16 +13828,6 @@
 			(type default)
 		)
 		(uuid "b5d0f60f-5b4a-486e-955e-3ad460da32ff")
-	)
-	(wire
-		(pts
-			(xy 320.04 345.44) (xy 327.66 345.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b6dc1fc2-e4d0-433c-a724-9a1d3f5a1c55")
 	)
 	(wire
 		(pts
@@ -14520,16 +14741,6 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 287.02) (xy 137.16 287.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0b62ef1-e87d-4aab-b486-3d97a20873e4")
-	)
-	(wire
-		(pts
 			(xy 370.84 71.12) (xy 370.84 73.66)
 		)
 		(stroke
@@ -14607,16 +14818,6 @@
 			(type default)
 		)
 		(uuid "e59b1552-d03d-4df4-a914-e72643d71155")
-	)
-	(wire
-		(pts
-			(xy 134.62 289.56) (xy 137.16 289.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5a4c4fd-7523-4e4f-9193-ba858283449d")
 	)
 	(wire
 		(pts
@@ -16142,30 +16343,6 @@
 			)
 		)
 	)
-	(global_label "I2S1_BCLK"
-		(shape output)
-		(at 137.16 287.02 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4b0b80e4-c31a-4b1b-a068-65a994ff9813")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 287.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "ESP_CHG_OFF"
 		(shape input)
 		(at 129.54 72.39 270)
@@ -16203,30 +16380,6 @@
 		(uuid "5424a878-31c7-4ac7-a6af-133072bce415")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 151.0914 266.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "I2S1_WS"
-		(shape output)
-		(at 137.16 289.56 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5462e65e-aea8-44c7-86ef-b39c192d5e0f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 289.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17534,30 +17687,6 @@
 			)
 		)
 	)
-	(global_label "SPK_EN"
-		(shape output)
-		(at 137.16 302.26 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b8b82811-0d35-40bd-8606-c92aa89dfa6c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 302.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "EN"
 		(shape output)
 		(at 102.87 261.62 180)
@@ -17955,30 +18084,6 @@
 		(uuid "cfe58e51-c805-4883-b559-e41ba04574b3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 356.0392 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "I2S1_DOUT"
-		(shape output)
-		(at 102.87 304.8 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d062fd38-60ec-4de8-8018-cdb3d0b9b2af")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 90.9948 304.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20716,7 +20821,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2915527"
+		(property "LCSC" "C2915527"
 			(at 529.59 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -25606,7 +25711,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C130026"
+		(property "LCSC" "C130026"
 			(at 119.38 402.59 0)
 			(hide yes)
 			(show_name no)
@@ -27023,82 +27128,6 @@
 			(project "Sthymuli-motherboard"
 				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
 					(reference "R108")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "sthymuli_jlc:TestPoint")
-		(at 139.7 264.16 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "45f54fb4-46da-4f2b-8689-b94390519e06")
-		(property "Reference" "TP102"
-			(at 146.05 264.16 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RXD0"
-			(at 151.13 264.16 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "sthymuli_jlc:TestPoint_Pad_D1.0mm"
-			(at 139.7 264.16 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 264.16 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 139.7 264.16 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "36bf4d4a-ff29-479f-8230-b116369139f8")
-		)
-		(instances
-			(project "Sthymuli-motherboard"
-				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
-					(reference "TP102")
 					(unit 1)
 				)
 			)
@@ -29212,7 +29241,7 @@
 		)
 	)
 	(symbol
-		(lib_id "sthymuli_jlc:Q_NMOS_Depletion_GSD")
+		(lib_id "sthymuli_jlc:Q_NMOS_GSD")
 		(at 90.17 199.39 0)
 		(mirror y)
 		(unit 1)
@@ -33571,7 +33600,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C365743"
+		(property "LCSC" "C365743"
 			(at 335.28 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -34963,7 +34992,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C970725"
+		(property "LCSC" "C970725"
 			(at 101.6 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -37331,7 +37360,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2915527"
+		(property "LCSC" "C2915527"
 			(at 293.37 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -38771,7 +38800,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2915527"
+		(property "LCSC" "C2915527"
 			(at 445.77 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -42754,7 +42783,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C3000171"
+		(property "LCSC" "C3000171"
 			(at 309.88 349.25 0)
 			(hide yes)
 			(show_name no)
@@ -43593,7 +43622,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2915527"
+		(property "LCSC" "C2915527"
 			(at 375.92 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -44142,16 +44171,6 @@
 				(justify left)
 			)
 		)
-		(pin "BB_PWR_GOOD" output
-			(at 233.68 72.39 0)
-			(uuid "11726620-7744-4c77-9ba7-1e7be2c249be")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "3V3_EN" input
 			(at 196.85 71.12 180)
 			(uuid "52377d56-ff2d-46f4-8c49-85c5878e69d5")
@@ -44391,6 +44410,106 @@
 				)
 			)
 		)
+	)
+	(no_connect
+		(at 134.62 287.02)
+		(uuid "def5735b-e31d-44ba-b65c-8c3f7fe9f4a9")
+	)
+	(no_connect
+		(at 134.62 289.56)
+		(uuid "541aef9f-e848-465d-8e6a-caa8f33c88ca")
+	)
+	(no_connect
+		(at 134.62 302.26)
+		(uuid "7c070c03-0d29-4965-9d2e-aeb46c0d9f1f")
+	)
+	(no_connect
+		(at 104.14 304.8)
+		(uuid "a4583ef2-3e7e-40f3-b1d8-a56f2a5d4f4c")
+	)
+	(no_connect
+		(at 134.62 264.16)
+		(uuid "ea35b4a7-f0ba-497a-ad24-873a626dba50")
+	)
+	(wire
+		(pts
+			(xy 322.58 337.82) (xy 322.58 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d4eb7c5-21e2-4fa2-b202-88d78d190c96")
+	)
+	(wire
+		(pts
+			(xy 322.58 345.44) (xy 327.66 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18a3530a-9423-4e36-a409-0a910c1016c6")
+	)
+	(wire
+		(pts
+			(xy 327.66 350.52) (xy 325.12 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69cc0508-7cc5-4805-8bb7-c287d5987731")
+	)
+	(label "RJ_SDA"
+		(at 325.12 350.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a170d849-7ced-4a35-8713-0c5061eeb6a8")
+	)
+	(wire
+		(pts
+			(xy 327.66 342.9) (xy 325.12 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89d58fb1-5a41-4be3-8c3c-f26cb61054f9")
+	)
+	(label "RJ_GPIO1"
+		(at 325.12 342.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "18669193-4f6b-4095-b087-bb2c0cc3c146")
+	)
+	(label "RJ_SDA"
+		(at 320.04 345.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a241da2a-9e8b-4fcc-abc3-067868526062")
+	)
+	(label "RJ_GPIO1"
+		(at 322.58 350.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6a7a406b-b434-4f30-ad93-9169f36e7747")
 	)
 	(sheet_instances
 		(path "/"

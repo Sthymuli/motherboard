@@ -455,7 +455,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C20917"
+			(property "LCSC" "C20917"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -748,7 +748,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C5224296"
+			(property "LCSC" "C5224296"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1310,7 +1310,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C45783"
+			(property "LCSC" "C45783"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1501,7 +1501,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C2889049"
+			(property "LCSC" "C2889049"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1667,7 +1667,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C840499"
+			(property "LCSC" "C840499"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1976,7 +1976,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C461021"
+			(property "LCSC" "C461021"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2269,7 +2269,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C167223"
+			(property "LCSC" "C167223"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2460,7 +2460,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C77091"
+			(property "LCSC" "C77091"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2651,7 +2651,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C2941042"
+			(property "LCSC" "C2941042"
 				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2877,7 +2877,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C154643"
+			(property "LCSC" "C154643"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3171,7 +3171,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C148213"
+			(property "LCSC" "C148213"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3338,7 +3338,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C2892380"
+			(property "LCSC" "C2892380"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3504,7 +3504,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C22452"
+			(property "LCSC" "C22452"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
