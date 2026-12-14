@@ -1,0 +1,205 @@
+(footprint "SKRTLAE010"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3.1 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "7de06ea8-e2c0-4776-ba76-3bd0d8247123")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SKRTLAE010"
+		(at 0 3.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "507830fe-d3c3-4764-8ac1-5f79ab64d255")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://tech.alpsalpine.com/e/products/detail/SKRTLAE010/"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "699e327d-5e96-4011-9c4b-1ef8ff9d8afe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "ALPS SKRTLAE010 side-push SMD tact switch 4.5x3.4x3.3 mm, LCSC C110293. Pins 1 and 3 are internally connected (both numbered 1); the stem points to +Y, its tip is 2.0 mm from the origin. Mounting pads (unnumbered) shortened to 0.8 mm to keep 0.25 mm from the guide holes."
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3c24813f-43c5-47e9-a227-c0e5cb9b1872")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.3 -1.58)
+		(end 2.3 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f124f75c-4352-4eef-952e-5205c94e2451")
+	)
+	(fp_rect
+		(start -1.0 1.5)
+		(end 1.0 2.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6ef5eef6-4f33-4277-9577-b8a13111181d")
+	)
+	(fp_line
+		(start -2.45 -1.7)
+		(end -2.45 -0.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1c681708-ed7b-4925-b544-11fe779d0627")
+	)
+	(fp_line
+		(start 2.45 -1.7)
+		(end 2.45 -0.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "23f68e5b-2924-4a54-8a22-993c84f19b52")
+	)
+	(fp_rect
+		(start -2.75 -2.13)
+		(end 2.75 2.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "dcec1cc5-d0e5-410f-a4f4-ee3e3e62fec7")
+	)
+	(pad "1" smd roundrect
+		(at -1.2 -0.98)
+		(size 0.65 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "8dafa9b2-36cb-4a3a-81ed-13d4b1452b14")
+	)
+	(pad "2" smd roundrect
+		(at 0.0 -0.98)
+		(size 0.6 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "9b5d008e-d2a8-469c-95a9-64a957c1f137")
+	)
+	(pad "1" smd roundrect
+		(at 1.2 -0.98)
+		(size 0.65 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "3f3792d2-b947-428f-974d-13e9b219f649")
+	)
+	(pad "" smd roundrect
+		(at -1.85 1.02)
+		(size 1.3 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "bd22f387-ec14-459b-bbca-a2fc58e68151")
+	)
+	(pad "" smd roundrect
+		(at 1.85 1.02)
+		(size 1.3 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "6560e3ae-174f-4da5-a206-23c4e72f6e0e")
+	)
+	(pad "" np_thru_hole circle
+		(at -2.125 -0.08)
+		(size 0.9 0.9)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(uuid "1217bae9-9781-42cf-acf8-6014d2028466")
+	)
+	(pad "" np_thru_hole circle
+		(at 2.125 -0.08)
+		(size 0.9 0.9)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(uuid "c6ab45b4-d79d-4c00-9584-9d456769c0a4")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "F.Cu")
+		(uuid "c7856fe5-d308-4dbd-bbae-7dea2f8e9b10")
+		(name "SKRT_NO_TRACKS")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -1.0 0.22) (xy 1.0 0.22) (xy 1.0 1.42) (xy -1.0 1.42)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/sthymuli_jlc.3dshapes/SKRTLAE010.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
