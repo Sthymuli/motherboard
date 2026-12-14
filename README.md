@@ -34,8 +34,8 @@ To run the same export locally: `scripts/export.sh` (see the comment at the top 
 
 ## Features
 
-* **MCU**: ESP32-S3-WROOM-1 (N16). Firmware is flashed and logged over native USB on the USB-C port; BOOT button (SW102).
-* **Power button** (SW101) with a soft-power latch: the ESP holds the rail on through `ESP_PWR_HOLD`.
+* **MCU**: ESP32-S3-WROOM-1 (N16). Firmware is flashed and logged over native USB on the USB-C port; BOOT button (SW102, ALPS SKRTLAE010 side-push, flush with the top edge).
+* **Power button** (SW101, SKRTLAE010 on the bottom side, stacked under SW102) with a soft-power latch: the ESP holds the rail on through `ESP_PWR_HOLD`.
 * **USB-C** input with USB PD: the CH224K requests 9 V. Input path: PTC fuse, TVS and LM74700 ideal diode.
 * **Battery**: single-cell **LiFePO4** (by design; not Li-ion).
   * CN3801 buck charger, charging to 3.625 V, with a 10k NTC (TH301) on the board.
@@ -138,4 +138,4 @@ Stock at JLC on 2026-12-13:
 
 * **Out of stock:** CH224K (C970725), BAT54WS (C7502694) and APDS-9960 (C93222). Replace them with in-stock parts before ordering.
 * **Short from 100 sets:** WSD20100DN56, the 47 mΩ shunt (C859912) and the SMD header (C5242198).
-* **Short at 1000 sets:** USB-C, XKB5858, VL53L5CX and the 18650 holder.
+* **Short at 1000 sets:** USB-C, VL53L5CX and the 18650 holder.

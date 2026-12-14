@@ -37,3 +37,11 @@
 (rule rj101_peg_in_u102_antenna_band
   (condition "(A.Reference == 'RJ101' && B.Reference == 'U102') || (A.Reference == 'U102' && B.Reference == 'RJ101')")
   (constraint courtyard_clearance (min -1mm)))
+# SW101 (B) and SW102 (F) are ALPS SKRTLAE010 stacked on the same spot: the vendor land pattern puts the terminals 0.15 mm from the guide holes, and both share the two 0.9 mm guide holes (pegs are 0.5 mm long, board 1.6 mm)
+(rule skrt_guide_holes
+  (condition "(A.memberOfFootprint('SW101') || A.memberOfFootprint('SW102')) && (B.memberOfFootprint('SW101') || B.memberOfFootprint('SW102'))")
+  (constraint hole_clearance (min 0.1mm))
+  (constraint hole_to_hole (min 0mm)))
+(rule skrt_stacked_courtyards
+  (condition "(A.Reference == 'SW101' && B.Reference == 'SW102') || (A.Reference == 'SW102' && B.Reference == 'SW101')")
+  (constraint courtyard_clearance (min -10mm)))
