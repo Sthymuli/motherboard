@@ -1734,6 +1734,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1745,6 +1746,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1756,6 +1758,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1767,6 +1770,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1778,6 +1782,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1789,6 +1794,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1800,6 +1806,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1811,6 +1818,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1822,6 +1830,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1833,6 +1842,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1844,6 +1854,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1855,6 +1866,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1866,6 +1878,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1877,6 +1890,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2418,6 +2432,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2429,6 +2444,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2440,6 +2456,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2451,6 +2468,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2462,6 +2480,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2473,6 +2492,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2484,6 +2504,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2495,6 +2516,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2506,6 +2528,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2517,6 +2540,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2528,6 +2552,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2539,6 +2564,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2550,6 +2576,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2561,6 +2588,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2572,6 +2600,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2583,6 +2612,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2594,6 +2624,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2744,6 +2775,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12366,226 +12398,6 @@
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/lib/sthymuli_jlc.3dshapes/C_0805_2012Metric.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
-	(footprint "sthymuli_jlc:SKRTLAE010"
-		(layer "F.Cu")
-		(uuid "527c2524-81bb-455a-b1dc-acc8085ef359")
-		(at 54.6 41.331 180)
-		(property "Reference" "SW102"
-			(at 0 -3.1 180)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "8fc132bf-ca19-44a3-a1fd-1e1eb1228af9")
-			(effects
-				(font
-					(size 0.8 0.8)
-					(thickness 0.1)
-				)
-			)
-		)
-		(property "Value" "SKRTLAE010"
-			(at 0 3.2 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(uuid "7fe74ff6-bab9-4f8f-921c-6adfcc2dca8f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://tech.alpsalpine.com/e/products/detail/SKRTLAE010/"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d077cac4-53fa-4d63-87f5-fe0e7367c0aa")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "Side-push SMD tact switch ALPS SKRTLAE010 (C110293)"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2dbb4ade-2f7a-474b-95a2-0a8de746d49b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC" "C110293"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "09ab758f-e6b7-4fb1-ac78-053347d2a8df")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(path "/36b94520-d1d4-4ef0-91b5-4e5d5bc744af")
-		(sheetname "/")
-		(sheetfile "Sthymuli-motherboard.kicad_sch")
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start 2.45 -1.7)
-			(end 2.45 -0.75)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "7b8f3219-e9f0-43b7-b88b-9650522a2424")
-		)
-		(fp_line
-			(start -2.45 -1.7)
-			(end -2.45 -0.75)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "e92d6d1e-7f9e-4908-8343-e96bcba7161a")
-		)
-		(fp_rect
-			(start -2.75 -2.13)
-			(end 2.75 2.25)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "c379edea-078b-4deb-9fe9-f11f5d6cdd66")
-		)
-		(fp_rect
-			(start -1 1.5)
-			(end 1 2)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "da63d683-c807-417b-b12c-cbdae4e7206e")
-		)
-		(fp_rect
-			(start -2.3 -1.58)
-			(end 2.3 1.5)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.Fab")
-			(uuid "4aa2ca65-1a75-4c34-9a6c-fa37d64644db")
-		)
-		(pad "" np_thru_hole circle
-			(at -2.125 -0.08 180)
-			(size 0.9 0.9)
-			(drill 0.9)
-			(layers "*.Cu" "*.Mask")
-			(uuid "ac351c9f-6d9d-4e76-a65b-bc5839925093")
-		)
-		(pad "" smd roundrect
-			(at -1.85 1.02 180)
-			(size 1.3 0.8)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.15)
-			(uuid "3fae0b23-4713-4de5-981f-576a06b6d534")
-		)
-		(pad "" smd roundrect
-			(at 1.85 1.02 180)
-			(size 1.3 0.8)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.15)
-			(uuid "23f0b3a3-b203-4777-9868-2a5bd119cc5b")
-		)
-		(pad "" np_thru_hole circle
-			(at 2.125 -0.08 180)
-			(size 0.9 0.9)
-			(drill 0.9)
-			(layers "*.Cu" "*.Mask")
-			(uuid "87dc830a-18e7-4311-9498-9870ec3f433a")
-		)
-		(pad "1" smd roundrect
-			(at -1.2 -0.98 180)
-			(size 0.65 1.8)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.15)
-			(net "GND")
-			(uuid "01cde207-2459-4386-8a4f-89804c006be0")
-		)
-		(pad "1" smd roundrect
-			(at 1.2 -0.98 180)
-			(size 0.65 1.8)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.15)
-			(net "GND")
-			(uuid "f9d4bb8b-ad69-422f-b1f2-aba59cc529d6")
-		)
-		(pad "2" smd roundrect
-			(at 0 -0.98 180)
-			(size 0.6 1.8)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.15)
-			(net "BOOT_MODE")
-			(uuid "21b964d3-d617-4feb-b836-e1a43128237c")
-		)
-		(zone
-			(layer "F.Cu")
-			(uuid "55a69efa-2212-4451-b382-262d8656ba6a")
-			(name "SKRT_NO_TRACKS")
-			(hatch edge 0.5)
-			(connect_pads
-				(clearance 0)
-			)
-			(min_thickness 0.25)
-			(keepout
-				(tracks not_allowed)
-				(vias not_allowed)
-				(pads allowed)
-				(copperpour not_allowed)
-				(footprints allowed)
-			)
-			(placement
-				(enabled no)
-				(sheetname "")
-			)
-			(fill
-				(thermal_gap 0.5)
-				(thermal_bridge_width 0.5)
-				(island_removal_mode 0)
-			)
-			(polygon
-				(pts
-					(xy 55.6 41.111) (xy 53.6 41.111) (xy 53.6 39.911) (xy 55.6 39.911)
-				)
-			)
-		)
-		(embedded_fonts no)
-		(model "${KIPRJMOD}/lib/sthymuli_jlc.3dshapes/SKRTLAE010.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29402,6 +29214,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29413,6 +29226,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29424,6 +29238,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29435,6 +29250,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29446,6 +29262,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29457,6 +29274,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29468,6 +29286,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29479,6 +29298,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29490,6 +29310,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29501,6 +29322,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29512,6 +29334,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29523,6 +29346,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29534,6 +29358,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29545,6 +29370,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29556,6 +29382,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29567,6 +29394,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -29578,6 +29406,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -30632,6 +30461,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -30643,6 +30473,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -30654,6 +30485,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -30665,6 +30497,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -37394,6 +37227,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37406,6 +37240,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37418,6 +37253,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37430,6 +37266,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37442,6 +37279,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37454,6 +37292,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37466,6 +37305,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37478,6 +37318,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37490,6 +37331,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37502,6 +37344,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37514,6 +37357,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37526,6 +37370,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37538,6 +37383,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37550,6 +37396,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -39505,6 +39352,231 @@
 			(uuid "7793e14b-02b8-49ba-a39b-b60861766ce4")
 		)
 		(embedded_fonts no)
+	)
+	(footprint "sthymuli_jlc:SKRTLAE010"
+		(layer "B.Cu")
+		(uuid "527c2524-81bb-455a-b1dc-acc8085ef359")
+		(at 89.35 42.02)
+		(property "Reference" "SW102"
+			(at 0 3.1 180)
+			(unlocked yes)
+			(layer "B.SilkS")
+			(uuid "8fc132bf-ca19-44a3-a1fd-1e1eb1228af9")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.1)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Value" "SKRTLAE010"
+			(at 0 -3.2 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(uuid "7fe74ff6-bab9-4f8f-921c-6adfcc2dca8f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" "https://tech.alpsalpine.com/e/products/detail/SKRTLAE010/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d077cac4-53fa-4d63-87f5-fe0e7367c0aa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Description" "Side-push SMD tact switch ALPS SKRTLAE010 (C110293)"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2dbb4ade-2f7a-474b-95a2-0a8de746d49b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C110293"
+			(at 0 0 0)
+			(layer "B.SilkS")
+			(hide yes)
+			(uuid "09ab758f-e6b7-4fb1-ac78-053347d2a8df")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(path "/36b94520-d1d4-4ef0-91b5-4e5d5bc744af")
+		(sheetname "/")
+		(sheetfile "Sthymuli-motherboard.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2.45 1.7)
+			(end -2.45 0.75)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "e92d6d1e-7f9e-4908-8343-e96bcba7161a")
+		)
+		(fp_line
+			(start 2.45 1.7)
+			(end 2.45 0.75)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "B.SilkS")
+			(uuid "7b8f3219-e9f0-43b7-b88b-9650522a2424")
+		)
+		(fp_rect
+			(start -2.75 2.13)
+			(end 2.75 -2.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "c379edea-078b-4deb-9fe9-f11f5d6cdd66")
+		)
+		(fp_rect
+			(start -2.3 1.58)
+			(end 2.3 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "4aa2ca65-1a75-4c34-9a6c-fa37d64644db")
+		)
+		(fp_rect
+			(start -1 -1.5)
+			(end 1 -2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "da63d683-c807-417b-b12c-cbdae4e7206e")
+		)
+		(pad "" np_thru_hole circle
+			(at -2.125 0.08)
+			(size 0.9 0.9)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(uuid "ac351c9f-6d9d-4e76-a65b-bc5839925093")
+		)
+		(pad "" smd roundrect
+			(at -1.85 -1.02)
+			(size 1.3 0.8)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.15)
+			(uuid "3fae0b23-4713-4de5-981f-576a06b6d534")
+		)
+		(pad "" smd roundrect
+			(at 1.85 -1.02)
+			(size 1.3 0.8)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.15)
+			(uuid "23f0b3a3-b203-4777-9868-2a5bd119cc5b")
+		)
+		(pad "" np_thru_hole circle
+			(at 2.125 0.08)
+			(size 0.9 0.9)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(uuid "87dc830a-18e7-4311-9498-9870ec3f433a")
+		)
+		(pad "1" smd roundrect
+			(at -1.2 0.98)
+			(size 0.65 1.8)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.15)
+			(net "GND")
+			(uuid "01cde207-2459-4386-8a4f-89804c006be0")
+		)
+		(pad "1" smd roundrect
+			(at 1.2 0.98)
+			(size 0.65 1.8)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.15)
+			(net "GND")
+			(uuid "f9d4bb8b-ad69-422f-b1f2-aba59cc529d6")
+		)
+		(pad "2" smd roundrect
+			(at 0 0.98)
+			(size 0.6 1.8)
+			(layers "B.Cu" "B.Mask" "B.Paste")
+			(roundrect_rratio 0.15)
+			(net "BOOT_MODE")
+			(uuid "21b964d3-d617-4feb-b836-e1a43128237c")
+		)
+		(zone
+			(layer "B.Cu")
+			(uuid "55a69efa-2212-4451-b382-262d8656ba6a")
+			(name "SKRT_NO_TRACKS")
+			(hatch edge 0.5)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.25)
+			(keepout
+				(tracks not_allowed)
+				(vias not_allowed)
+				(pads allowed)
+				(copperpour not_allowed)
+				(footprints allowed)
+			)
+			(placement
+				(enabled no)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.5)
+				(thermal_bridge_width 0.5)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy 88.35 41.8) (xy 90.35 41.8) (xy 90.35 40.6) (xy 88.35 40.6)
+				)
+			)
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib/sthymuli_jlc.3dshapes/SKRTLAE010.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "sthymuli_jlc:F1812"
 		(layer "B.Cu")
@@ -48381,6 +48453,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -48393,6 +48466,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -48405,6 +48479,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -48417,6 +48492,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -48429,6 +48505,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -48441,6 +48518,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -48453,6 +48531,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -48465,6 +48544,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -48477,6 +48557,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -48489,6 +48570,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -48501,6 +48583,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -48513,6 +48596,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -48525,6 +48609,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -48537,6 +48622,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -52107,9 +52193,9 @@
 	(footprint "sthymuli_jlc:SKRTLAE010"
 		(layer "B.Cu")
 		(uuid "f5cb9fc2-6db6-4f37-b34c-8081407af580")
-		(at 54.6 41.331)
+		(at 57.126073 41.457099 -1)
 		(property "Reference" "SW101"
-			(at 0 3.1 180)
+			(at 0 3.1 179)
 			(unlocked yes)
 			(layer "B.SilkS")
 			(uuid "a7a5c94d-22b5-4120-9845-c499d94afddf")
@@ -52122,7 +52208,7 @@
 			)
 		)
 		(property "Value" "SKRTLAE010"
-			(at 0 -3.2 180)
+			(at 0 -3.2 179)
 			(unlocked yes)
 			(layer "B.Fab")
 			(uuid "6010f012-6e1b-4a18-85d0-7e65a841a7dd")
@@ -52135,7 +52221,7 @@
 			)
 		)
 		(property "Datasheet" "https://tech.alpsalpine.com/e/products/detail/SKRTLAE010/"
-			(at 0 0 180)
+			(at 0 0 179)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -52149,7 +52235,7 @@
 			)
 		)
 		(property "Description" "Side-push SMD tact switch ALPS SKRTLAE010 (C110293)"
-			(at 0 0 180)
+			(at 0 0 179)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -52163,7 +52249,7 @@
 			)
 		)
 		(property "LCSC" "C110293"
-			(at 0 0 180)
+			(at 0 0 179)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "2b7de66b-8fbe-409d-8ace-b23083c3ed15")
@@ -52200,9 +52286,10 @@
 			(layer "B.SilkS")
 			(uuid "1b37fa69-960e-4aec-930c-f08c068a74e3")
 		)
-		(fp_rect
-			(start -2.75 2.13)
-			(end 2.75 -2.25)
+		(fp_poly
+			(pts
+				(xy -2.75 -2.25) (xy 2.75 -2.25) (xy 2.75 2.13) (xy -2.75 2.13)
+			)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -52211,9 +52298,10 @@
 			(layer "B.CrtYd")
 			(uuid "91bc5bb0-7ea8-40ae-bfe1-746ca8eae93f")
 		)
-		(fp_rect
-			(start -2.3 1.58)
-			(end 2.3 -1.5)
+		(fp_poly
+			(pts
+				(xy -2.3 -1.5) (xy 2.3 -1.5) (xy 2.3 1.58) (xy -2.3 1.58)
+			)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -52222,9 +52310,10 @@
 			(layer "B.Fab")
 			(uuid "27dfe7da-5482-4df0-9cae-9ed342453dfb")
 		)
-		(fp_rect
-			(start -1 -1.5)
-			(end 1 -2)
+		(fp_poly
+			(pts
+				(xy -1 -2) (xy 1 -2) (xy 1 -1.5) (xy -1 -1.5)
+			)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -52234,35 +52323,35 @@
 			(uuid "b483ec96-1bb9-4e5b-9f2b-afe48ec1c3bd")
 		)
 		(pad "" np_thru_hole circle
-			(at -2.125 0.08)
+			(at -2.125 0.08 359)
 			(size 0.9 0.9)
 			(drill 0.9)
 			(layers "*.Cu" "*.Mask")
 			(uuid "ac003e24-7b62-4b65-97b8-de31212fc31f")
 		)
 		(pad "" smd roundrect
-			(at -1.85 -1.02)
+			(at -1.85 -1.02 359)
 			(size 1.3 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.15)
 			(uuid "92ea0d20-e708-4f9a-9ccc-4c932416e652")
 		)
 		(pad "" smd roundrect
-			(at 1.85 -1.02)
+			(at 1.85 -1.02 359)
 			(size 1.3 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.15)
 			(uuid "d91c552b-64c8-4078-a231-4c2f7359eaeb")
 		)
 		(pad "" np_thru_hole circle
-			(at 2.125 0.08)
+			(at 2.125 0.08 359)
 			(size 0.9 0.9)
 			(drill 0.9)
 			(layers "*.Cu" "*.Mask")
 			(uuid "ade2844a-b407-4475-8bb7-ac96c6a66a78")
 		)
 		(pad "1" smd roundrect
-			(at -1.2 0.98)
+			(at -1.2 0.98 359)
 			(size 0.65 1.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.15)
@@ -52270,7 +52359,7 @@
 			(uuid "022bf1b5-5a56-4865-8725-06ee3d8675d7")
 		)
 		(pad "1" smd roundrect
-			(at 1.2 0.98)
+			(at 1.2 0.98 359)
 			(size 0.65 1.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.15)
@@ -52278,7 +52367,7 @@
 			(uuid "c6ec451b-bdd3-4d39-9d3e-91d8312e8daa")
 		)
 		(pad "2" smd roundrect
-			(at 0 0.98)
+			(at 0 0.98 359)
 			(size 0.6 1.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.15)
@@ -52312,7 +52401,7 @@
 			)
 			(polygon
 				(pts
-					(xy 53.6 41.111) (xy 55.6 41.111) (xy 55.6 39.911) (xy 53.6 39.911)
+					(xy 56.130065 41.21968) (xy 58.12976 41.254585) (xy 58.150703 40.054768) (xy 56.151008 40.019863)
 				)
 			)
 		)
