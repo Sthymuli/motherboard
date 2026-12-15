@@ -1,4 +1,8 @@
 (version 1)
+# Signal vias are 0.3/0.15 (JLCPCB 6-layer: 0.15 mm via hole, via hole-to-hole 0.2 mm); plated pad holes keep 0.5 mm to any other hole
+(rule pad_hole_to_hole
+  (condition "A.Type == 'Pad' || B.Type == 'Pad'")
+  (constraint hole_to_hole (min 0.5mm)))
 (rule usb_grid
   (condition "A.NetClass == 'USB'")
   (constraint clearance (min 0.127mm)))
@@ -17,9 +21,9 @@
 (rule gnd_solid_power_parts
   (condition "A.Type == 'Pad' && A.NetName == 'GND' && (A.memberOfFootprint('C501') || A.memberOfFootprint('C502') || A.memberOfFootprint('C306') || A.memberOfFootprint('C134') || A.memberOfFootprint('D302'))")
   (constraint zone_connection solid))
-# 0402 GND pads, USB-C shield (thermals on the other layers) and FPC GND pin: one spoke is enough
+# Small GND pads hemmed in by routing, USB-C and RJ45 shield pins (connected on other layers too) and FPC GND pins: one spoke is enough
 (rule gnd_one_spoke_ok
-  (condition "A.Type == 'Pad' && A.NetName == 'GND' && (A.memberOfFootprint('C101') || A.memberOfFootprint('R106') || A.memberOfFootprint('J101') || A.memberOfFootprint('FPC101'))")
+  (condition "A.Type == 'Pad' && A.NetName == 'GND' && (A.memberOfFootprint('C101') || A.memberOfFootprint('R106') || A.memberOfFootprint('J101') || A.memberOfFootprint('FPC101') || A.memberOfFootprint('FPC104') || A.memberOfFootprint('RJ101') || A.memberOfFootprint('C121') || A.memberOfFootprint('C122') || A.memberOfFootprint('C128') || A.memberOfFootprint('C130') || A.memberOfFootprint('C136') || A.memberOfFootprint('C505') || A.memberOfFootprint('R137') || A.memberOfFootprint('R202') || A.memberOfFootprint('U108'))")
   (constraint min_resolved_spokes 1))
 # SW101 (B) side tabs reach the J101 shell outline (copper gap 0.61 mm); both parts are user-locked
 (rule sw101_vs_j101_courtyard
@@ -37,11 +41,12 @@
 (rule rj101_peg_in_u102_antenna_band
   (condition "(A.Reference == 'RJ101' && B.Reference == 'U102') || (A.Reference == 'U102' && B.Reference == 'RJ101')")
   (constraint courtyard_clearance (min -1mm)))
-# SW101 (B) and SW102 (F) are ALPS SKRTLAE010 stacked on the same spot: the vendor land pattern puts the terminals 0.15 mm from the guide holes, and both share the two 0.9 mm guide holes (pegs are 0.5 mm long, board 1.6 mm)
+# SW101 and SW102 are ALPS SKRTLAE010 (both on B): the vendor land pattern puts the terminals 0.15 mm from the 0.9 mm guide-peg holes
 (rule skrt_guide_holes
   (condition "(A.memberOfFootprint('SW101') || A.memberOfFootprint('SW102')) && (B.memberOfFootprint('SW101') || B.memberOfFootprint('SW102'))")
   (constraint hole_clearance (min 0.1mm))
   (constraint hole_to_hole (min 0mm)))
-(rule skrt_stacked_courtyards
-  (condition "(A.Reference == 'SW101' && B.Reference == 'SW102') || (A.Reference == 'SW102' && B.Reference == 'SW101')")
+# SW102 (user-placed under the U102 antenna overhang) has its two plastic guide-peg holes inside the U102 courtyard; no copper involved
+(rule sw102_holes_in_u102_courtyard
+  (condition "(A.Reference == 'SW102' && B.Reference == 'U102') || (A.Reference == 'U102' && B.Reference == 'SW102')")
   (constraint courtyard_clearance (min -10mm)))
