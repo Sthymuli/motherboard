@@ -63341,6 +63341,29 @@
 		(layer "Edge.Cuts")
 		(uuid "fe1bfaeb-bbaf-447f-acf2-33369008147f")
 	)
+	(gr_text "github.com/Sthymuli/motherboard"
+		(at 46.8 41.13 -16)
+		(layer "F.SilkS")
+		(uuid "27f7efc8-6a25-48a6-a252-9a28e8f2d2ce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "Sthymuli motherboard v1.0"
+		(at 27.9 45.75 47)
+		(layer "B.SilkS")
+		(uuid "e729fff1-eb62-4e0e-8bca-b2ae5f66422e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
 	(segment
 		(start 65.444 53.7837)
 		(end 65.343999 53.6837)
