@@ -50,3 +50,12 @@
 (rule sw102_holes_in_u102_courtyard
   (condition "(A.Reference == 'SW102' && B.Reference == 'U102') || (A.Reference == 'U102' && B.Reference == 'SW102')")
   (constraint courtyard_clearance (min -10mm)))
+# D104 (SOD-323) outline line sits on the U401 (SOT-23-6) outline line on B.Silkscreen; library silk, cosmetic only
+(rule d104_u401_silk_outline
+  (condition "(A.memberOfFootprint('D104') && B.memberOfFootprint('U401')) || (A.memberOfFootprint('U401') && B.memberOfFootprint('D104'))")
+  (constraint silk_clearance)
+  (severity ignore))
+# GND pour slivers where the inner/outer GND planes wrap around GND vias and pads: GND-to-GND necks inside the plane, not a current path
+(rule gnd_pour_necks
+  (condition "A.Type == 'Zone' && A.NetName == 'GND'")
+  (constraint connection_width (min 0mm)))
