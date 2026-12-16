@@ -13,10 +13,6 @@
 (rule u501_own_pads
   (condition "A.memberOfFootprint('U501') && B.memberOfFootprint('U501')")
   (constraint clearance (min 0.15mm)))
-# D106 sits in the antenna-clearance band of the U102 courtyard, ~6 mm outside the module body
-(rule d106_in_u102_antenna_band
-  (condition "(A.Reference == 'D106' && B.Reference == 'U102') || (A.Reference == 'U102' && B.Reference == 'D106')")
-  (constraint courtyard_clearance (min -10mm)))
 # GND pads of bulk caps / SMA diode with only one side open to the pour: solid connection
 (rule gnd_solid_power_parts
   (condition "A.Type == 'Pad' && A.NetName == 'GND' && (A.memberOfFootprint('C501') || A.memberOfFootprint('C502') || A.memberOfFootprint('C306') || A.memberOfFootprint('C134') || A.memberOfFootprint('D302'))")
@@ -59,3 +55,8 @@
 (rule gnd_pour_necks
   (condition "A.Type == 'Zone' && A.NetName == 'GND'")
   (constraint connection_width (min 0mm)))
+# JP103 (VBAT/+BATT jumper) sits between the L501 outline and RJ101 LED pin 9; its library outline lacks 0.01-0.02 mm of room on both sides; cosmetic only
+(rule jp103_silk_outline
+  (condition "A.memberOfFootprint('JP103') || B.memberOfFootprint('JP103')")
+  (constraint silk_clearance)
+  (severity ignore))
