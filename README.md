@@ -22,6 +22,8 @@ Regenerated automatically by the [export workflow](.github/workflows/export.yml)
   * [BOM (CSV)](exports/Sthymuli-motherboard_bom.csv): Comment, Designator, Footprint, LCSC Part #, Quantity
   * [Placement / CPL (CSV)](exports/Sthymuli-motherboard_cpl.csv): Designator, Mid X, Mid Y, Rotation, Layer; only the parts in the BOM
 
+  Bottom-side rotations are converted to JLC's convention (180 - KiCad angle), because KiCad mirrors bottom parts and JLC does not.
+
   Check part rotations in JLC's placement preview before ordering. KiCad and JLC sometimes use a different 0° for the same package.
 
 To run the same export locally: `scripts/export.sh` (see the comment at the top of the script for the Flatpak KiCad variant).
