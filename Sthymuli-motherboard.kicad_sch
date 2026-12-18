@@ -34822,7 +34822,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "0R"
 			(at 74.93 76.2 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -34843,7 +34843,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_uni-royal-uniroyal-elec-0603waf1002t5e_C25804.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C21189.html"
 			(at 74.93 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -34865,7 +34865,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C21189"
 			(at 74.93 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -36074,7 +36074,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "0R"
 			(at 118.11 59.69 90)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -36095,7 +36095,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C4410.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C17888.html"
 			(at 118.11 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -36117,7 +36117,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4410"
+		(property "LCSC" "C17888"
 			(at 118.11 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -37120,7 +37120,7 @@
 				)
 			)
 		)
-		(property "Value" "CH224K"
+		(property "Value" "CH224A"
 			(at 100.965 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37141,7 +37141,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C970725.pdf"
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20250227/6D68A1393FFD6E9F0B2393231A5DDBA5.pdf"
 			(at 101.6 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -37174,7 +37174,7 @@
 				)
 			)
 		)
-		(property "MPN" "CH224K"
+		(property "MPN" "CH224A"
 			(at 101.6 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -37185,7 +37185,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C970725"
+		(property "LCSC" "C42459160"
 			(at 101.6 110.49 0)
 			(hide yes)
 			(show_name no)
