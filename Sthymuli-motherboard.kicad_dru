@@ -60,3 +60,8 @@
   (condition "A.memberOfFootprint('JP103') || B.memberOfFootprint('JP103')")
   (constraint silk_clearance)
   (severity ignore))
+
+# C201 (0805) courtyard margin overlaps the L201 body-size courtyard by about 0.05 mm; the part bodies stay more than 0.5 mm apart
+(rule c201_vs_l201_courtyard
+  (condition "(A.Reference == 'C201' && B.Reference == 'L201') || (A.Reference == 'L201' && B.Reference == 'C201')")
+  (constraint courtyard_clearance (min -0.1mm)))

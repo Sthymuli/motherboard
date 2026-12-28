@@ -11,10 +11,9 @@
 	)
 	(property "LCSC Part" "C705330")
 	(fp_line (start -0.0374 -2.1) (end 0.3574 -2.1) (layer F.SilkS) (width 0.25))
-	(fp_line (start 0.185 2.1) (end -2.2 2.1) (layer F.SilkS) (width 0.25))
 	(fp_line (start -2.2 -2.0351) (end -2.2 -1.48) (layer F.SilkS) (width 0.25))
-	(fp_line (start -2.20 1.48) (end -2.20 2.10) (layer F.SilkS) (width 0.25))
-	(fp_line (start 2.2 2.09) (end 2.2 1.48) (layer F.SilkS) (width 0.25))
+	(fp_line (start -2.20 1.48) (end -2.20 1.68) (layer F.SilkS) (width 0.25))
+	(fp_line (start 2.2 1.68) (end 2.2 1.48) (layer F.SilkS) (width 0.25))
 	(fp_line (start 2.2 -1.48) (end 2.2 -1.8356) (layer F.SilkS) (width 0.25))
 	(pad 1 smd rect (at -1.85 0.00 0.00) (size 1.500 2.500) (layers F.Cu F.Paste F.Mask))
 	(pad 2 smd rect (at 1.85 0.00 0.00) (size 1.500 2.500) (layers F.Cu F.Paste F.Mask))
@@ -23,7 +22,7 @@
 	(fp_line (start -2.20 -2.05) (end 2.20 -2.05) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 2.20 -2.05) (end 2.20 2.05) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 2.20 2.05) (end -2.20 2.05) (layer F.CrtYd) (width 0.05))
-	(model "/home/nemo/Downloads/Sthymuli-motherboard/lib/sthymuli_jlc.3dshapes/IND-SMD_L4.4-W4.2-H1.2_PSPMAA0412.wrl"
+	(model "${KIPRJMOD}/lib/sthymuli_jlc.3dshapes/IND-SMD_L4.4-W4.2-H1.2_PSPMAA0412.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))
