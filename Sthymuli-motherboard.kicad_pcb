@@ -63344,7 +63344,7 @@
 			)
 		)
 	)
-	(gr_text "Sthymuli motherboard v1.0"
+	(gr_text "Sthymuli motherboard v2.0"
 		(at 27.9 45.75 47)
 		(layer "B.SilkS")
 		(uuid "e729fff1-eb62-4e0e-8bca-b2ae5f66422e")
